@@ -93,12 +93,12 @@
     ],
     "require": {
         "bcgov/gdx_analytics_drupal_snowplow": "dev-main",
+        "bcgov/cs_notify": "^1.0",
         "billboardjs/billboard": "^3.10",
         "bower-asset/codemirror": "^6.65",
         "composer/installers": "^2.2",
         "cweagans/composer-patches": "^1",
         "d3/d3": "^7.8",
-        "bcgov/cs_notify": "^1.0",
         "drupal/action": "^0.2",
         "drupal/admin_toolbar": "^3.0",
         "drupal/auto_username": "^2.0",
