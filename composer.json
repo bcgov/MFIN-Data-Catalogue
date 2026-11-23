@@ -19,6 +19,10 @@
         },
         {
             "type": "vcs",
+            "url": "https://github.com/danhgov/cs_notify.git"
+        },
+        {
+            "type": "vcs",
             "url": "https://github.com/openplus/opbb"
         },
         {
@@ -89,6 +93,7 @@
     ],
     "require": {
         "bcgov/gdx_analytics_drupal_snowplow": "dev-main",
+        "bcgov/cs_notify": "^1.0",
         "billboardjs/billboard": "^3.10",
         "bower-asset/codemirror": "^6.65",
         "composer/installers": "^2.2",

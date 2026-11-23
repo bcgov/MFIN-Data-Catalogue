@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a00ba48f37b9cf6c86935ec08c63ebe5",
+    "content-hash": "90f2c119deefcb920f6615cb898b42cd",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -61,6 +61,35 @@
                 "source": "https://github.com/asm89/stack-cors/tree/v2.4.0"
             },
             "time": "2026-01-28T13:08:04+00:00"
+        },
+        {
+            "name": "bcgov/cs_notify",
+            "version": "1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/danhgov/cs_notify.git",
+                "reference": "bd07b7925d4654b1d29ed99cc09917ee4d4ba2a3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/danhgov/cs_notify/zipball/bd07b7925d4654b1d29ed99cc09917ee4d4ba2a3",
+                "reference": "bd07b7925d4654b1d29ed99cc09917ee4d4ba2a3",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/core": "^8.8 || ^9 || ^10 || ^11"
+            },
+            "type": "drupal-module",
+            "license": [
+                "Apache-2.0"
+            ],
+            "description": "Notification functionality, using the Notify API from Connected Services",
+            "homepage": "https://github.com/danhgov/cs_notify",
+            "support": {
+                "source": "https://github.com/danhgov/cs_notify/tree/1.0.1",
+                "issues": "https://github.com/danhgov/cs_notify/issues"
+            },
+            "time": "2026-11-20T01:02:12+00:00"
         },
         {
             "name": "bcgov/gdx_analytics_drupal_snowplow",
