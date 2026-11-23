@@ -17,5 +17,6 @@ complete_list:
 partial_list:
   - block.block.dc_theme_footer
   - block.block.dc_theme_footerprod
+  - cs_notify.settings
   - gdx_analytics_drupal_snowplow.settings
   - metatag.metatag_defaults.global

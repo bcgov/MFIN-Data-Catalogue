@@ -1,0 +1,4 @@
+adding:
+  environment: prod
+removing:
+  environment: test
