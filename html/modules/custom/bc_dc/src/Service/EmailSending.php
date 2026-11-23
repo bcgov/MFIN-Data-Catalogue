@@ -154,8 +154,10 @@ class EmailSending implements ContainerInjectionInterface {
             'query' => ['destination' => '/node/' . $asset_needing_review->id()],
             'absolute' => TRUE,
           ]);
-          $prev_review_date = strtotime($asset_needing_review->field_last_review_date->value);
+          
+          $prev_review_date = strtotime(bc_dc__get_last_review_or_published_date($asset_needing_review));
           $review_freq_months = $asset_needing_review->field_review_interval->value;
+          $is_first_review = empty($asset_needing_review->field_last_review_date->value);
 
           // Calculate $next_review_date.
           [$y, $m, $d] = explode(' ', date('Y m d', $prev_review_date));
@@ -167,9 +169,9 @@ class EmailSending implements ContainerInjectionInterface {
           // GC Notify requires Markdown formatting, not HTML.
           $body_records_to_review .= t(<<<END_RECORD_TO_REVIEW
 [@asset_title](@url_via_login) @review_is_overdue
-* Last Reviewed: @prev_review_date
+* @last_reviewed_heading: @prev_review_date
 * Review Frequency: @review_freq
-* Next Review Due: @next_review_date (@next_review_ago_or_fromnow)
+* @next_review_due_heading: @next_review_date (@next_review_ago_or_fromnow)
 
 
 END_RECORD_TO_REVIEW,
@@ -179,10 +181,12 @@ END_RECORD_TO_REVIEW,
               '@review_is_overdue' => $update_type == static::REVIEW_OVERDUE
                 ? '(review of this record is **overdue**)'
                 : '',
+              '@last_reviewed_heading' => $is_first_review ? 'Published' : 'Last Reviewed',
               '@prev_review_date' => date('F j, Y', $prev_review_date),
               '@review_freq'      => $review_freq_months == 12
                 ? 'Annually'
                 : $this->formatPlural($review_freq_months, 'Every month', 'Every @count months'),
+              '@next_review_due_heading' => $is_first_review ? 'First Review Due' : 'Next Review Due',
               '@next_review_ago_or_fromnow' => time() > $next_review_date
                 ? $date_formatter->formatTimeDiffSince($next_review_date) . ' overdue'
                 : $date_formatter->formatTimeDiffUntil($next_review_date) . ' from now',
