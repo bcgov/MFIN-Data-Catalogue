@@ -1687,7 +1687,7 @@ display:
       path: user/%user/watchlist
       menu:
         type: tab
-        title: Watchlist
+        title: Watch list
         description: ''
         weight: -5
         expanded: false

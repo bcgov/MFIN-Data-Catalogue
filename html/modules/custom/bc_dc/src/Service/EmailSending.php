@@ -410,7 +410,7 @@ END_BODY,
     $body_content = t(<<<END_BODY
 Dear @first_name,
 
-In the Finance Data Catalogue, you previously bookmarked the metadata record "@asset_name"@possible_new_title. 
+In the Finance Data Catalogue, you previously added the metadata record "@asset_name"@possible_new_title to your watch list.
 
 This @nice_record_type_name has just been updated. Click to view:
 
@@ -418,9 +418,9 @@ This @nice_record_type_name has just been updated. Click to view:
 
 ___
 
-If you no longer want these reminders, you can unbookmark the related record here:
+If you no longer want these reminders, you can remove the record from your watch list here:
 
-- ["My bookmarks", in the Finance Data Catalogue](@subscriber_alerts_url)
+- ["My watch list", in the Finance Data Catalogue](@subscriber_alerts_url)
 
 
 END_BODY,
@@ -431,7 +431,7 @@ END_BODY,
         '@possible_new_title' => $possible_new_title,
         '@links_to_show' => $links_to_show,
         '@subscriber_alerts_url' => Url::fromRoute('user.login', [], [
-          'query' => ['destination' => '/user/' . $owner->id() . '/bookmarks'],
+          'query' => ['destination' => '/user/' . $owner->id() . '/watchlist'],
           'absolute' => TRUE,
         ])->toString(),
       ]
