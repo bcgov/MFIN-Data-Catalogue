@@ -297,6 +297,8 @@
                 "3456882 - HTML encodings (e.g. '&amp;') showing up in legend": "https://www.drupal.org/files/issues/2024-06-26/3456882-html-encoding-fix.patch"
             },
             "drupal/core": {
+                "BCBB-149 - Disable install.php for extra security": "composer.patches/BCBB-149.core.disable-install.php.patch.txt",
+                "BCBB-149 - Disable update.php for extra security":  "composer.patches/BCBB-149.core.disable-update.php.patch.txt",
                 "571548 - Identifiers longer than 63 characters are truncated, causing Views to break on Postgres": "composer.patches/571548.core.mr6379-as-at-2026-04-22.patch.txt",
 		            "2280479 - Add setting to EntityReferenceSelection plugins to prevent references to referencing entity": "https://www.drupal.org/files/issues/2024-12-11/drupal-self_reference_d11-2280479-106.patch",
                 "2821962 - Views exposed filters don't combine with contextual filters when using exposed form in block": "https://www.drupal.org/files/issues/2024-03-19/drupal-exposed-contextual-filters-2821962-65.patch",

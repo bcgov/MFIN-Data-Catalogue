@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a00ba48f37b9cf6c86935ec08c63ebe5",
+    "content-hash": "2523d551b081981035d0ce9351864c8f",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -109,7 +109,7 @@
             "version": "6.65.7",
             "source": {
                 "type": "git",
-                "url": "https://github.com/components/codemirror.git",
+                "url": "git@github.com:components/codemirror.git",
                 "reference": "e90054a9063d3ceece4869563681901d5acd5003"
             },
             "dist": {
