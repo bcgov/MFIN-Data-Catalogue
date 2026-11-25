@@ -1,0 +1,22 @@
+diff --git a/core/install.php b/core/install.php
+index 6e5ddffb1e8..c52e029f1b7 100644
+--- a/core/install.php
++++ b/core/install.php
+@@ -1,5 +1,17 @@
+ <?php
+ 
++################################################
++#
++
++echo "install.php has been disabled on this site for security.";
++exit;
++
++# If you actually need to run the installer, 
++#   remove this block of code and the exit() statement above.
++#   It is placed here by a patch in the composer.json file.
++#
++#####################################################
++
+ /**
+  * @file
+  * Initiates a browser-based installation of Drupal.
