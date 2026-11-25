@@ -29,6 +29,8 @@
     },
     "patches": {
             "drupal/core": {
+                "BCBB-149 - Disable install.php for extra security": "composer.patches/BCBB-149.core.disable-install.php.patch.txt",
+                "BCBB-149 - Disable update.php for extra security":  "composer.patches/BCBB-149.core.disable-update.php.patch.txt",
                 "571548 - Identifiers longer than 63 characters are truncated, causing Views to break on Postgres": "composer.patches/571548.core.mr6379-as-at-2026-04-17.patch.txt"
             },
             "drupal/openid_connect": {

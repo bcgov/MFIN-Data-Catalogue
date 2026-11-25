@@ -1,0 +1,25 @@
+diff --git a/assets/scaffold/files/update.php b/assets/scaffold/files/update.php
+index d1fff8edf4c..c8ac93ffe29 100644
+--- a/assets/scaffold/files/update.php
++++ b/assets/scaffold/files/update.php
+@@ -1,5 +1,20 @@
+ <?php
+ 
++###############################################
++#
++
++echo "update.php has been disabled on this site for security.";
++exit;
++
++# Rather than update.php, you can run 'drush updb'.
++# 
++# If you really want to use update.php
++#   remove this block of code and the exit() statement above.
++#   It is placed here by a patch in the composer.json file.
++#
++#####################################################
++
++
+ /**
+  * @file
+  * The PHP page that handles updating the Drupal installation.
