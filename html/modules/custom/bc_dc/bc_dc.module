@@ -7,6 +7,7 @@
 
 use Drupal\bc_dc\Controller\BcDcCreateFileController;
 use Drupal\block\Entity\Block;
+use Drupal\Component\Utility\NestedArray;
 use Drupal\Core\Access\AccessResult;
 use Drupal\Core\Access\AccessResultAllowed;
 use Drupal\Core\Access\AccessResultInterface;
@@ -144,8 +145,9 @@ function bc_dc_preprocess_flag(array &$variables): void {
  */
 function bc_dc_preprocess_node__data_set(array &$variables): void {
   // Hide fields on view and build pages based on field_data_set_type.
+  $helperService = \Drupal::service('bc_dc.hide_some_dataset_fields');
   foreach (array_keys($variables['content']) as $field_key) {
-    if (!bc_dc_data_set_has_field($variables['node'], $field_key)) {
+    if ($helperService->fieldShouldBeHidden($variables['node'], $field_key)) {
       $variables['content'][$field_key]['#access'] = FALSE;
     }
   }
@@ -177,24 +179,6 @@ function bc_dc_preprocess_taxonomy_term__organization(array &$variables): void {
 }
 
 /**
- * Implements hook_shs_FIELDNAME_class_definitions_alter() for field_data_set_type.
- */
-function bc_dc_shs_field_data_set_type_class_definitions_alter(array &$definitions, array $context): void {
-  // Override the widget. The override is in library bc_dc/bc_dc.form.
-  $definitions['views']['widget'] = 'Drupal.bc_dc.WidgetView';
-}
-
-/**
- * Implements hook_preprocess_HOOK() for input.html.twig.
- */
-function bc_dc_preprocess_input(array &$variables): void {
-  // Add library bc_dc/bc_dc.form to pages that have a shs component.
-  if (isset($variables['element']['#shs'])) {
-    $variables['#attached']['library'][] = 'bc_dc/bc_dc.form';
-  }
-}
-
-/**
  * Implements hook_theme().
  */
 function bc_dc_theme(array $existing, string $type, string $theme, string $path): array {
@@ -219,7 +203,8 @@ function bc_dc_theme_suggestions_block_alter(array &$suggestions, array $variabl
     ($variables['elements']['#plugin_id'] === 'entity_view:node' && in_array($variables['elements']['content']['#view_mode'], $sections, TRUE))
   )) {
     $node = \Drupal::request()->attributes->get('node');
-    if ($node && !bc_dc_data_set_has_field($node, 'field_columns')) {
+    $helperService = \Drupal::service('bc_dc.hide_some_dataset_fields');
+    if ($node && $helperService->fieldShouldBeHidden($node, 'field_columns')) {
       $suggestions = ['bc_dc_blank'];
     }
   }
@@ -566,7 +551,7 @@ function bc_dc_form_webform_submission_create_data_set_form_alter(array &$form, 
     $form['elements']['field_primary_responsibility_org']['#access'] = FALSE;
   }
 
-  // If there are no options (and this is not an admin user), hide the form and display a message. 
+  // If there are no options (and this is not an admin user), hide the form and display a message.
   // Otherwise, hide the message and display the form.
   if ($count === 0 && !$user->hasPermission('edit own field_primary_responsibility_org')) {
     foreach (array_keys($form['elements']) as $key) {
@@ -608,6 +593,11 @@ function bc_dc_form_alter(array &$form, FormStateInterface $form_state, string $
  * Implements hook_form_FORM_ID_alter().
  */
 function bc_dc_form_node_data_set_edit_form_alter(array &$form, FormStateInterface $form_state, string $form_id): void {
+
+  // Hide some fields. e.g. 'Form Number' field should be hidden on 
+  //   all data-sets, except for ones of type 'Form'.
+  \Drupal::service('bc_dc.hide_some_dataset_fields')->hideOnEditForm($form, $form_state);
+
   // Remove the "Edit all" button.
   $form['field_columns']['widget']['header_actions']['actions']['edit_all']['#access'] = FALSE;
   // Remove the "Collapse all" action.
@@ -659,9 +649,11 @@ function bc_dc_form_node_data_set_edit_form_alter(array &$form, FormStateInterfa
     $form['actions']['cancel']['#attributes']['class'][] = 'btn btn-danger';
   }
 
-  // Add custom validate handler that runs first.
+  // Add custom validate handler and CSHS root-locking JS/CSS on Build/Edit modes.
   // Do not run for the default display mode, which admins may use.
   if ($form_state->get('form_display')?->getMode() !== 'default') {
+    $form['#attached']['library'][] = 'bc_dc/bc_dc.form';
+
     if (!isset($form['#validate'])) {
       $form['#validate'] = [];
     }
@@ -693,21 +685,30 @@ function _bc_dc_get_term_root_ancestor(int $tid): ?TermInterface {
  */
 function _bc_dc_form_node_data_set_edit_form_validate(array &$form, FormStateInterface $form_state): void {
   // Saving should always be to a draft state. This must run first to ensure it
-  // will work regardless of what transtions are configured.
+  // will work regardless of what transitions are configured.
   $form_state->setValue(['moderation_state', '0', 'value'], 'draft');
 
-  // Check that the root ancestor of the field_data_set_type has not changed.
-  // Old field_data_set_type.
-  if ($form_state->hasValue('field_data_set_type')) {
-    $node = $form_state->getFormObject()->getEntity();
-    $old_type = (int) $node->field_data_set_type?->first()?->getValue()['target_id'] ?? NULL;
-    // New field_data_set_type.
-    $new_type = (int) $form_state->getValue('field_data_set_type')[0]['target_id'] ?? NULL;
-    // If the type has changed, check if their root ancestors have changed.
-    if ($new_type !== $old_type) {
-      $old_type_root = _bc_dc_get_term_root_ancestor($old_type);
-      $new_type_root = _bc_dc_get_term_root_ancestor($new_type);
-      if (!$new_type_root || $new_type_root->id() !== $old_type_root->id()) {
+  // Enforce that the root record type cannot be changed on existing nodes.
+  /** @var \Drupal\node\NodeInterface $node */
+  $node = $form_state->getFormObject()->getEntity();
+
+  if (!$node->isNew() && $form_state->hasValue('field_data_set_type')) {
+    // With lineage saved, delta 0 on the stored entity is always the root term ID.
+    $old_root_tid = (int) $node->get('field_data_set_type')->target_id;
+
+    // Safely extract delta 0 from form_state.
+    $submitted_values = $form_state->getValue('field_data_set_type');
+    $new_tid = NestedArray::getValue($submitted_values, [0, 'target_id']);
+
+    // Fallback in case CSHS passes raw unmassaged structure ['target_id' => [...]].
+    if (!$new_tid && isset($submitted_values['target_id'])) {
+      $raw = $submitted_values['target_id'];
+      $new_tid = is_array($raw) ? reset($raw) : $raw;
+    }
+
+    if ($old_root_tid && $new_tid && $old_root_tid !== (int) $new_tid) {
+      $new_root = _bc_dc_get_term_root_ancestor((int) $new_tid);
+      if (!$new_root || (int) $new_root->id() !== $old_root_tid) {
         $form_state->setErrorByName('field_data_set_type', t('The metadata root record type cannot be changed.'));
       }
     }
@@ -1035,42 +1036,6 @@ function bc_dc__add_count_to_restriction_report(ViewExecutable $view) {
 }
 
 /**
- * Implements hook_views_query_alter().
- */
-function bc_dc_views_query_alter(ViewExecutable $view, QueryPluginBase $query): void {
-  switch ($view->id()) {
-    case 'report_builder':
-      foreach ($query->where ?? [] as $condition_group_key => $condition_group) {
-        foreach ($condition_group['conditions'] as $condition_key => $condition) {
-          // Change the data_set type to include all descendents of the term.
-          if ($condition['field'] === 'node_field_data_node_field_revision__node__field_data_set_type.field_data_set_type_target_id = :node__field_data_set_type_field_data_set_type_target_id') {
-            $taxonomy_term_storage = \Drupal::entityTypeManager()->getStorage('taxonomy_term');
-
-            // Load the term selected in the filter.
-            $term = $taxonomy_term_storage->load($condition['value'][':node__field_data_set_type_field_data_set_type_target_id']);
-
-            // Make an array of tid of current and descendent terms.
-            $descendent_tids = [$term->id()];
-            foreach ($taxonomy_term_storage->loadTree($term->bundle(), $term->id()) as $descendent_term) {
-              $descendent_tids[] = $descendent_term->tid;
-            }
-
-            // Replace the condition with an IN condition.
-            $condition['field'] = 'node_field_data_node_field_revision__node__field_data_set_type.field_data_set_type_target_id IN(:node__field_data_set_type_field_data_set_type_target_id[])';
-            $condition['value'] = [
-              ':node__field_data_set_type_field_data_set_type_target_id[]' => $descendent_tids,
-            ];
-            $query->where[$condition_group_key]['conditions'][$condition_key] = $condition;
-            // Once the condition is replaced, leave both loops.
-            break 2;
-          }
-        }
-      }
-      break;
-  }
-}
-
-/**
  * Implements hook_menu_local_tasks_alter().
  */
 function bc_dc_menu_local_tasks_alter(array &$data, string $route_name, RefinableCacheableDependencyInterface &$cacheability): void {
@@ -1150,6 +1115,20 @@ function bc_dc_preprocess_breadcrumb(array &$variables): void {
       $site_name = \Drupal::config('system.site')->get('name');
       $variables['breadcrumb'][$key]['text'] = $site_name;
     }
+  }
+}
+
+/**
+ * Implements hook_element_info_alter().
+ *
+ * Disables the Chosen library on CSHS select elements to prevent conflicts.
+ *
+ * @see https://www.drupal.org/project/cshs/issues/2877973
+ */
+function bc_dc_element_info_alter(array &$info): void {
+  if (isset($info['cshs'])) {
+    $info['cshs']['#chosen'] = FALSE;
+    $info['cshs']['#attributes']['class'][] = 'chosen-disable';
   }
 }
 
@@ -1283,67 +1262,6 @@ function bc_dc_field_widget_single_element_paragraphs_form_alter(array &$element
       }
     }
   }
-}
-
-/**
- * Return whether a data_set has a field based on its root field_data_set_type.
- *
- * In data_set nodes, some fields are hidden based on the type of the root
- * taxonomy term ancestor of the node's field_data_set_type. The fields hidden
- * here must match the configuration in conditional_fields.
- *
- * @param \Drupal\node\NodeInterface $node
- *   The node to check.
- * @param string $field_key
- *   The field key.
- *
- * @return bool
- *   TRUE when the node has the field, FALSE otherwise.
- */
-function bc_dc_data_set_has_field(NodeInterface $node, string $field_key): bool {
-  $fields_to_hide = [
-    'field_authoritative_info',
-    'field_columns',
-    'field_critical_information',
-    'field_data_quality_issues',
-    'field_data_set_historical_change',
-    'field_data_sets_used',
-    'field_source_system',
-    'field_form_number',
-  ];
-
-  // If it is not one of the fields that may be hidden, do not hide.
-  if (!in_array($field_key, $fields_to_hide, TRUE)) {
-    return TRUE;
-  }
-
-  // Determine this node's root field_data_set_type.
-  static $data_set_type;
-  if (!isset($data_set_type)) {
-    $type_tid = $node->field_data_set_type?->first()?->target_id;
-    if ($type_tid) {
-      $root_term = _bc_dc_get_term_root_ancestor($type_tid);
-      $data_set_type = $root_term->field_root_type?->first()?->getValue()['value'] ?? FALSE;
-    }
-  }
-
-  // "Data" type has all fields.
-  if ($data_set_type === 'data') {
-    return $field_key !== 'field_form_number';
-  }
-
-  // "Form" type has field_form_number.
-  if ($data_set_type === 'form' && $field_key === 'field_form_number') {
-    return TRUE;
-  }
-
-  // "Report" type has field_data_sets_used.
-  if ($data_set_type === 'report' && $field_key === 'field_data_sets_used') {
-    return TRUE;
-  }
-
-  // Otherwise, hide the field.
-  return FALSE;
 }
 
 /**

@@ -27,12 +27,12 @@ module:
   ckeditor_codemirror: 0
   clipboardjs: 0
   comment: 0
-  conditional_fields: 0
   config: 0
   config_ignore: 0
   config_split: 0
   content_moderation: 0
   contextual: 0
+  cshs: 0
   csv_serialization: 0
   ctools: 0
   ctools_views: 0

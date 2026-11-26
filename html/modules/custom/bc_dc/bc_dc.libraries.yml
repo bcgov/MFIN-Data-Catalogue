@@ -1,8 +1,13 @@
 bc_dc.form:
   js:
-    js/views/WidgetView.js: {}
+    js/cshs_disable_root.js: {}
   dependencies:
-    - shs/shs.form
+    - core/drupal
+    - core/once
+  css:
+    theme:
+      css/cshs_form.css: {}
+
 
 views-custom-scroll:
   js:

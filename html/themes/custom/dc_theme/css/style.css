@@ -42,6 +42,19 @@
   display: none;
 }
 
+/* Align the wrapper so the items sit inline next to the field label */
+.field--name-field-data-set-type .field__items {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* Inject the ' > ' separator after every item except the final one */
+.field--name-field-data-set-type .field__item:not(:last-child)::after {
+  content: " > ";
+  white-space: pre; /* Preserves the spaces on either side of the chevron */
+}
+
 @media only screen and (min-width: 576px) {
   .path-user .block-region-top-right {
     height: 100%;
