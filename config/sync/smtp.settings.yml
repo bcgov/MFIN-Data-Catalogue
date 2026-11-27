@@ -3,12 +3,12 @@ _core:
 langcode: en
 smtp_on: false
 smtp_host: ''
-smtp_hostbackup: ''
+smtp_hostbackup: 'SEE settings.openshift.php WHERE THESE VALUES ARE SET/OVERRIDDEN.'
 smtp_port: '25'
 smtp_protocol: standard
 smtp_autotls: true
 smtp_timeout: 30
-smtp_username: ''
+smtp_username: 'SEE settings.openshift.php WHERE THESE VALUES ARE SET/OVERRIDDEN.'
 smtp_password: ''
 smtp_from: ''
 smtp_fromname: ''
