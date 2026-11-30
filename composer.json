@@ -22,10 +22,6 @@
             "url": "https://github.com/danhgov/cs_notify.git"
         },
         {
-            "type": "vcs",
-            "url": "https://github.com/openplus/opbb"
-        },
-        {
             "type": "package",
             "package": {
                 "name": "billboardjs/billboard",
@@ -304,7 +300,7 @@
                 "BCBB-149 - Disable install.php for extra security": "composer.patches/BCBB-149.core.disable-install.php.patch.txt",
                 "BCBB-149 - Disable update.php for extra security":  "composer.patches/BCBB-149.core.disable-update.php.patch.txt",
                 "571548 - Identifiers longer than 63 characters are truncated, causing Views to break on Postgres": "composer.patches/571548.core.mr6379-as-at-2026-04-22.patch.txt",
-		            "2280479 - Add setting to EntityReferenceSelection plugins to prevent references to referencing entity": "https://www.drupal.org/files/issues/2024-12-11/drupal-self_reference_d11-2280479-106.patch",
+		        "2280479 - Add setting to EntityReferenceSelection plugins to prevent references to referencing entity": "https://www.drupal.org/files/issues/2024-12-11/drupal-self_reference_d11-2280479-106.patch",
                 "2821962 - Views exposed filters don't combine with contextual filters when using exposed form in block": "https://www.drupal.org/files/issues/2024-03-19/drupal-exposed-contextual-filters-2821962-65.patch",
                 "3079534 - Views JOIN condition fails in PostgreSQL when comparing entity identifiers of different datatypes": "https://www.drupal.org/files/issues/2024-01-17/drupal-views_postgres_join_no_tests-3079534-36.patch",
                 "2840283 - Problem with action path for embedded forms": "https://www.drupal.org/files/issues/2020-03-19/linked-display-2840283-40_1.patch",
@@ -312,7 +308,7 @@
                 "2920527 - Postgres driver issue with nested savepoints mimic_implicit_commit duplicated": "composer.patches/2920527.core.mr10896-as-at-2026-08-12.patch.txt"
             },
             "drupal/ctools": {
-                "2759445 - Manually pass an argument to a views block through interface": "https://www.drupal.org/files/issues/2023-01-18/2759445-100.patch"
+                "2759445 - Manually pass an argument to a views block through interface": "https://www.drupal.org/files/issues/2026-11-26/2759445-119.patch"
             },
             "drupal/diff": {
                 "2954352 - Local tasks for node not visible on diff.revisions_diff route": "https://www.drupal.org/files/issues/2026-08-13/diff-add_local_tasks-2954352-34.patch"
@@ -325,7 +321,6 @@
                 "2910704 - IPE toggle preview not working in IE": "https://www.drupal.org/files/issues/panels-ipe-card-flip-ie-error-2910704.diff"
             },
             "drupal/role_delegation": {
-                "3475414 - Allow users with administer users to see Roles tab via a setting": "https://www.drupal.org/files/issues/2026-04-03/role_delegation-3475414-d11-1.6-rebased_0.patch",
                 "3284859 - Roles being stripped from users when saved if user has no access to roles field": "composer.patches/3284859.role_delegation.mr6-as-at-2026-04-30.patch.txt"
             },
             "drupal/shs": {
