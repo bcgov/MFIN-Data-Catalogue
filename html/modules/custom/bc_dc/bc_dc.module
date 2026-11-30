@@ -390,11 +390,15 @@ function bc_dc_node_presave(NodeInterface $node): void {
   // Update field_review_status.
   \Drupal::service('bc_dc.update_review_status')->updateEntity($node, FALSE);
 
-  // For nodes added via the API, it is easy to forget to set the text format for body.
-  //   If you forget, it defaults to 'plain_text', even though 'basic_html' is the only
-  //   format permitted.
-  // Fix this, just in case.
-  if (empty($node->body->format)) {
+  // Clients posting via JSON:API often omit body.format, which then falls
+  // back to plain_text. basic_html is the only format allowed here, so set
+  // it and wrap the raw text in <p>.
+  //
+  // Only do this when the body has content. On an empty body, assigning
+  // ->format creates a new item, which saves '<p></p>'. The field then
+  // counts as filled, so the Build page hides the "Required" marker and
+  // workflow checks don't catch a missing Summary.
+  if (!$node->get('body')->isEmpty() && empty($node->body->format)) {
     $node->body->format = 'basic_html';
     $node->body->value = '<p>' . $node->body->value . '</p>';
   }
@@ -594,7 +598,7 @@ function bc_dc_form_alter(array &$form, FormStateInterface $form_state, string $
  */
 function bc_dc_form_node_data_set_edit_form_alter(array &$form, FormStateInterface $form_state, string $form_id): void {
 
-  // Hide some fields. e.g. 'Form Number' field should be hidden on 
+  // Hide some fields. e.g. 'Form Number' field should be hidden on
   //   all data-sets, except for ones of type 'Form'.
   \Drupal::service('bc_dc.hide_some_dataset_fields')->hideOnEditForm($form, $form_state);
 
