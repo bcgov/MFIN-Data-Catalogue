@@ -136,6 +136,7 @@
         "drupal/insert_view_adv": "^2.0@alpha",
         "drupal/linkit": "^7.0",
         "drupal/menu_link_attributes": "^1.6",
+        "drupal/message_gcnotify": "^1.0",
         "drupal/metatag": "^2.0",
         "drupal/openid_connect": "^3.0@alpha",
         "drupal/page_manager": "^4.0",
