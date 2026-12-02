@@ -8,3 +8,10 @@ webserver_type: nginx-fpm
 database:
     type: postgres
     version: "17"
+hooks:
+  post-import-db:
+    - exec: psql -U db -d db -c "CREATE EXTENSION IF NOT EXISTS pg_trgm;"
+      service: db
+  post-start:
+    - exec: psql -U db -d db -c "CREATE EXTENSION IF NOT EXISTS pg_trgm;"
+      service: db
