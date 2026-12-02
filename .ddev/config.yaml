@@ -1,8 +1,10 @@
 NEWBB: This is not a complete DDEV config file, but only a couple essential parts for basebuild.
 NEWBB2: Merge these in, and delete these comments.
 
+type: drupal11
 docroot: html
-php_version: "8.3"
+php_version: "8.4"
+webserver_type: nginx-fpm
 database:
     type: postgres
-    version: "16"
+    version: "17"
