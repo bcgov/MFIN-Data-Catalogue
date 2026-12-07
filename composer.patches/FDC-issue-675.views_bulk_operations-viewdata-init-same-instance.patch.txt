@@ -1,0 +1,15 @@
+diff --git a/src/Service/ViewsBulkOperationsViewData.php b/src/Service/ViewsBulkOperationsViewData.php
+--- a/src/Service/ViewsBulkOperationsViewData.php
++++ b/src/Service/ViewsBulkOperationsViewData.php
+@@ -77,9 +77,8 @@ class ViewsBulkOperationsViewData implements ViewsBulkOperationsViewDataInterfac
+   public function init(ViewExecutable $view, DisplayPluginBase $display, $relationship): void {
+     // Don't reinitialize if we're working on the same view.
+     if (
+-      $this->view !== NULL &&
+-      $this->view->id() === $view->id() &&
+-      $this->view->current_display === $view->current_display
++      $this->view === $view &&
++      $this->displayHandler === $display
+     ) {
+       return;
+     }

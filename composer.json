@@ -174,7 +174,7 @@
         "drupal/vbo_export": "^4.1",
         "drupal/views_argument_token": "^2.0",
         "drupal/views_bulk_edit": "^3.0",
-        "drupal/views_bulk_operations": "4.3.3",
+        "drupal/views_bulk_operations": "4.3.4",
         "drupal/views_data_export": "^1.4",
         "drupal/views_field_view": "^1.0@beta",
         "drupal/webform": "^6.3",
@@ -339,6 +339,9 @@
             },
             "drupal/vbo_export": {
                 "3257067 - Ensure PrivateTempStore key is not too long": "https://www.drupal.org/files/issues/2023-06-29/vbo_export-cid_too_long-3257067-9.patch"
+            },
+            "drupal/views_bulk_operations": {
+                "FDC-issue-675 - VBO checkboxes missing with Search API block, 4.3.4+ ... Re-init ViewData service when view instance differs": "composer.patches/FDC-issue-675.views_bulk_operations-viewdata-init-same-instance.patch.txt"
             }
         }
     },
