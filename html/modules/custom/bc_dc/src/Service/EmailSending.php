@@ -64,8 +64,8 @@ class EmailSending implements ContainerInjectionInterface {
 
   public function sendTestEmailToDan(): void {
     $this->notificationClient->sendEmailQueued(
-      ['dan.howard@gov.bc.ca'], 
-      'Your queued application', 
+      ['to' => ['dan.howard@gov.bc.ca'], 'cc' => ['d3howard@gmail.com']],
+      'Your queued application-o',
       "<h2>Hello kind sir</h2><p>Your application has been received.</p>"
     );
   }
