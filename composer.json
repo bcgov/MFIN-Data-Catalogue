@@ -174,7 +174,7 @@
         "drupal/vbo_export": "^4.1",
         "drupal/views_argument_token": "^2.0",
         "drupal/views_bulk_edit": "^3.0",
-        "drupal/views_bulk_operations": "4.3.4",
+        "drupal/views_bulk_operations": "^4.3",
         "drupal/views_data_export": "^1.4",
         "drupal/views_field_view": "^1.0@beta",
         "drupal/webform": "^6.3",
