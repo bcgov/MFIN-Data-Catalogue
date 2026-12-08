@@ -161,6 +161,12 @@ $config['environment_indicator.indicator']['name']     = 'localhost';
 $config['environment_indicator.indicator']['bg_color'] = 'hsl(220, 100%, 67%)';
 $config['environment_indicator.indicator']['fg_color'] = '#222330';
 
+/**
+ * Connected Services 'Notify'
+ * 
+ * (You can set this API key as an environment variable in your .ddev/config.local.yaml file.)
+ */
+$config['cs_notify.settings']['api_key'] = getenv('CS_NOTIFY_API_KEY');
 
 /**
  * GDX Snowplow Analytics
