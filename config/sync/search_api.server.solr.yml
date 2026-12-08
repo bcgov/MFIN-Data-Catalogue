@@ -38,13 +38,13 @@ backend_config:
   server_prefix: ''
   domain: generic
   environment: default
-  connector: solr_cloud_basic_auth
+  connector: comes-from-settings.php
   connector_config:
     scheme: http
-    host: solr
+    host: comes-from-settings.php
     port: 8983
     path: /
-    core: bc-data-catalogue
+    core: comes-from-settings.php
     timeout: 5
     index_timeout: 5
     optimize_timeout: 10
@@ -60,8 +60,8 @@ backend_config:
     stats_cache: org.apache.solr.search.stats.LRUStatsCache
     distrib: true
     context: solr
-    username: this-value-stored-in-settings-file-or-in-a-vault
-    password: ''
+    username: comes-from-settings.php
+    password: comes-from-settings.php
   optimize: false
   fallback_multiple: false
   disabled_field_types: {  }

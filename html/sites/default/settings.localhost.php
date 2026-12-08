@@ -171,6 +171,22 @@ $config['gdx_analytics_drupal_snowplow.settings']['gdx_collector_mode'] = 'spm.a
 
 
 /**
+ * Solr
+ */
+$config['search_api.server.solr'] = [
+  'backend_config' => [
+    'connector' => 'basic_auth',
+    'connector_config' => [
+      'host' => 'solr',
+      'core' => 'dev',
+      'username' => 'solr',
+      'password' => 'SolrRocks',
+    ],
+  ],
+];
+
+
+/**
  * File settings (Custom).
  *
  * This will remove orphaned (deleted) files from the file system on the
