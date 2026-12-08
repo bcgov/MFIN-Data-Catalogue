@@ -24,7 +24,7 @@ class BcbbSearchApiForm extends FormBase {
   /**
    * {@inheritdoc}
    */
-  public function buildForm(array $form, FormStateInterface $form_state, array $config = NULL): array {
+  public function buildForm(array $form, FormStateInterface $form_state, ?array $config = NULL): array {
     $form['search_url'] = [
       '#type' => 'hidden',
       '#default_value' => $config['search']['search_url'],
