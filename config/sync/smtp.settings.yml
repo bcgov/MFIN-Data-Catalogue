@@ -1,14 +1,14 @@
 _core:
   default_config_hash: HENvUIeX6xNPGRB1w3z6rT9a71LM_hKXATF6XrM9WvM
 langcode: en
-smtp_on: false
-smtp_host: ''
-smtp_hostbackup: 'SEE settings.openshift.php WHERE THESE VALUES ARE SET/OVERRIDDEN.'
+smtp_on: true
+smtp_host: 'apps.smtp.gov.bc.ca'
+smtp_hostbackup: ''
 smtp_port: '25'
-smtp_protocol: standard
+smtp_protocol: ''
 smtp_autotls: true
 smtp_timeout: 30
-smtp_username: 'SEE settings.openshift.php WHERE THESE VALUES ARE SET/OVERRIDDEN.'
+smtp_username: ''
 smtp_password: ''
 smtp_from: ''
 smtp_fromname: ''
