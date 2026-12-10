@@ -65,16 +65,16 @@
         },
         {
             "name": "bcgov/cs_notify",
-            "version": "1.1.0",
+            "version": "1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/danhgov/cs_notify.git",
-                "reference": "ba983b1d8570a37cb472f35110ff766ea53bba36"
+                "reference": "f5122d34eb82535e4f1326432e1f2ffa2d32c47d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/danhgov/cs_notify/zipball/ba983b1d8570a37cb472f35110ff766ea53bba36",
-                "reference": "ba983b1d8570a37cb472f35110ff766ea53bba36",
+                "url": "https://api.github.com/repos/danhgov/cs_notify/zipball/f5122d34eb82535e4f1326432e1f2ffa2d32c47d",
+                "reference": "f5122d34eb82535e4f1326432e1f2ffa2d32c47d",
                 "shasum": ""
             },
             "require": {
@@ -87,10 +87,10 @@
             "description": "Notification functionality, using the Notify API from Connected Services",
             "homepage": "https://github.com/danhgov/cs_notify",
             "support": {
-                "source": "https://github.com/danhgov/cs_notify/tree/1.1.0",
+                "source": "https://github.com/danhgov/cs_notify/tree/1.1.1",
                 "issues": "https://github.com/danhgov/cs_notify/issues"
             },
-            "time": "2026-12-04T00:04:49+00:00"
+            "time": "2026-12-10T23:38:34+00:00"
         },
         {
             "name": "bcgov/gdx_analytics_drupal_snowplow",
