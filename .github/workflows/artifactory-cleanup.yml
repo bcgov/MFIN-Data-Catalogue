@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   cleanup:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-26.04
 
     steps:
       - uses: jfrog/setup-jfrog-cli@v5
