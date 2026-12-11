@@ -1,14 +1,21 @@
 diff --git a/core/install.php b/core/install.php
-index 6e5ddffb1e8..c52e029f1b7 100644
+index 6e5ddffb1e8..c2cebbd6271 100644
 --- a/core/install.php
 +++ b/core/install.php
-@@ -1,5 +1,17 @@
+@@ -1,5 +1,24 @@
  <?php
  
 +################################################
 +#
 +
-+echo "install.php has been disabled on this site for security.";
++print <<<END_HTML
++  <html>
++  <body>
++      <p><code>install.php</code> has been disabled on this site for security.</p>
++      <p>Return to <a href="/">the home page</a>.</p>
++  </body>
++  </html>
++END_HTML;
 +exit;
 +
 +# If you actually need to run the installer, 
