@@ -4,3 +4,4 @@ environment: test
 api_key: '<this value will be set from settings.php>'
 timeout: 30
 process_notify_queues_during_cron: false
+previous_mail_backend: php_mail
