@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "899a958c81d4cf10c4dabdd8d89c1a56",
+    "content-hash": "85be1c747e7de1abce5e00c059162f04",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -2016,27 +2016,27 @@
         },
         {
             "name": "drupal/better_exposed_filters",
-            "version": "7.2.0",
+            "version": "8.0.1",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/better_exposed_filters.git",
-                "reference": "7.2.0"
+                "reference": "8.0.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/better_exposed_filters-7.2.0.zip",
-                "reference": "7.2.0",
-                "shasum": "dcb7b5e560fe578ef041cf7e1f6a691dc4d56575"
+                "url": "https://ftp.drupal.org/files/projects/better_exposed_filters-8.0.1.zip",
+                "reference": "8.0.1",
+                "shasum": "35a3b5e119e53f69fa22b24dcfc6a5c6fb9f66bf"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11 || ^12",
+                "drupal/core": "^11.4 || ^12",
                 "drupal/nouislider_js": "^15.8.1"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "7.2.0",
-                    "datestamp": "1791536367",
+                    "version": "8.0.1",
+                    "datestamp": "1797031035",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2095,7 +2095,7 @@
                 "source": "https://git.drupalcode.org/project/better_exposed_filters",
                 "issues": "https://www.drupal.org/project/issues/better_exposed_filters"
             },
-            "published-time": "2026-10-09T08:59:07+00:00"
+            "published-time": "2026-12-11T23:16:55+00:00"
         },
         {
             "name": "drupal/book",

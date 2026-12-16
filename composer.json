@@ -98,7 +98,7 @@
         "drupal/action": "^0.2",
         "drupal/admin_toolbar": "^3.0",
         "drupal/auto_username": "^2.0",
-        "drupal/better_exposed_filters": "^7.0",
+        "drupal/better_exposed_filters": "^8.0",
         "drupal/book": "^2.0",
         "drupal/bootstrap5": "^4",
         "drupal/cancel_button": "^1.4",
