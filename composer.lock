@@ -275,16 +275,16 @@
         },
         {
             "name": "composer/installers",
-            "version": "v2.3.0",
+            "version": "v2.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/installers.git",
-                "reference": "12fb2dfe5e16183de69e784a7b84046c43d97e8e"
+                "reference": "d4ed731e9e1a7c13de31273d536a718f3dffcb16"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/installers/zipball/12fb2dfe5e16183de69e784a7b84046c43d97e8e",
-                "reference": "12fb2dfe5e16183de69e784a7b84046c43d97e8e",
+                "url": "https://api.github.com/repos/composer/installers/zipball/d4ed731e9e1a7c13de31273d536a718f3dffcb16",
+                "reference": "d4ed731e9e1a7c13de31273d536a718f3dffcb16",
                 "shasum": ""
             },
             "require": {
@@ -292,12 +292,12 @@
                 "php": "^7.2 || ^8.0"
             },
             "require-dev": {
-                "composer/composer": "^1.10.27 || ^2.7",
-                "composer/semver": "^1.7.2 || ^3.4.0",
-                "phpstan/phpstan": "^1.11",
-                "phpstan/phpstan-phpunit": "^1",
-                "symfony/phpunit-bridge": "^7.1.1",
-                "symfony/process": "^5 || ^6 || ^7"
+                "composer/composer": "^1.10.27 || ^2.7.8",
+                "composer/semver": "^1.7.2 || ^3.4.2",
+                "phpstan/phpstan": "^1.11.11",
+                "phpstan/phpstan-phpunit": "^1.4",
+                "phpunit/phpunit": "^8.5.39 || ^9.6.20",
+                "symfony/process": "^5 || ^6 || ^7.1.3"
             },
             "type": "composer-plugin",
             "extra": {
@@ -324,7 +324,6 @@
                 }
             ],
             "description": "A multi-framework Composer library installer",
-            "homepage": "https://composer.github.io/installers/",
             "keywords": [
                 "Dolibarr",
                 "Eliasis",
@@ -401,7 +400,7 @@
             ],
             "support": {
                 "issues": "https://github.com/composer/installers/issues",
-                "source": "https://github.com/composer/installers/tree/v2.3.0"
+                "source": "https://github.com/composer/installers/tree/v2.4.0"
             },
             "funding": [
                 {
@@ -411,14 +410,10 @@
                 {
                     "url": "https://github.com/composer",
                     "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/composer/composer",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2024-06-24T20:46:46+00:00",
-            "published-time": "2024-06-24T21:01:36+00:00"
+            "time": "2026-12-14T08:57:49+00:00",
+            "published-time": "2026-12-14T08:58:49+00:00"
         },
         {
             "name": "composer/pcre",
@@ -2894,16 +2889,16 @@
         },
         {
             "name": "drupal/core",
-            "version": "11.4.14",
+            "version": "11.4.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core.git",
-                "reference": "898cfdbbe6cc58c108d9f90fd3c0e8c3cb70dcf5"
+                "reference": "7891edaba1dc6b377d172854002d51ea2d3476e7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core/zipball/898cfdbbe6cc58c108d9f90fd3c0e8c3cb70dcf5",
-                "reference": "898cfdbbe6cc58c108d9f90fd3c0e8c3cb70dcf5",
+                "url": "https://api.github.com/repos/drupal/core/zipball/7891edaba1dc6b377d172854002d51ea2d3476e7",
+                "reference": "7891edaba1dc6b377d172854002d51ea2d3476e7",
                 "shasum": ""
             },
             "require": {
@@ -2943,19 +2938,19 @@
                 "symfony/event-dispatcher": "^7.4",
                 "symfony/filesystem": "^7.4",
                 "symfony/finder": "^7.4",
-                "symfony/http-foundation": "^7.4.13",
-                "symfony/http-kernel": "^7.4.12",
-                "symfony/mailer": "^7.4.12",
-                "symfony/mime": "^7.4.12",
+                "symfony/http-foundation": "^7.4.27",
+                "symfony/http-kernel": "^7.4.27",
+                "symfony/mailer": "^7.4.27",
+                "symfony/mime": "^7.4.27",
                 "symfony/polyfill-iconv": "^1.32",
                 "symfony/polyfill-php84": "^1.32",
                 "symfony/polyfill-php85": "^1.32",
                 "symfony/polyfill-php86": "^1.37",
                 "symfony/process": "^7.4.5",
-                "symfony/psr-http-message-bridge": "^7.4",
-                "symfony/routing": "^7.4.13",
+                "symfony/psr-http-message-bridge": "^7.4.27",
+                "symfony/routing": "^7.4.27",
                 "symfony/runtime": "^7.4",
-                "symfony/serializer": "^7.4",
+                "symfony/serializer": "^7.4.27",
                 "symfony/validator": "^7.4",
                 "symfony/yaml": "^7.4.12",
                 "twig/html-extra": "^3.23",
@@ -3076,7 +3071,7 @@
             ],
             "description": "Drupal is an open source content management platform powering millions of websites and applications.",
             "support": {
-                "source": "https://github.com/drupal/core/tree/11.4.14"
+                "source": "https://github.com/drupal/core/tree/11.4.15"
             },
             "funding": [
                 {
@@ -3084,12 +3079,12 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-11-25T16:43:05+00:00",
-            "published-time": "2026-11-25T17:04:21+00:00"
+            "time": "2026-12-16T17:12:49+00:00",
+            "published-time": "2026-12-16T17:40:47+00:00"
         },
         {
             "name": "drupal/core-composer-scaffold",
-            "version": "11.4.14",
+            "version": "11.4.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-composer-scaffold.git",
@@ -3133,30 +3128,30 @@
                 "drupal"
             ],
             "support": {
-                "source": "https://github.com/drupal/core-composer-scaffold/tree/11.4.14"
+                "source": "https://github.com/drupal/core-composer-scaffold/tree/11.4.15"
             },
             "time": "2026-07-09T23:23:24+00:00",
-            "published-time": "2026-11-25T17:05:31+00:00"
+            "published-time": "2026-12-16T17:41:59+00:00"
         },
         {
             "name": "drupal/core-recommended",
-            "version": "11.4.14",
+            "version": "11.4.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-recommended.git",
-                "reference": "3d8ef41b4127947f17738c0345d747a5f4285289"
+                "reference": "88a4d7fa2d49cec902e37498e94cfdd3eeac8894"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core-recommended/zipball/3d8ef41b4127947f17738c0345d747a5f4285289",
-                "reference": "3d8ef41b4127947f17738c0345d747a5f4285289",
+                "url": "https://api.github.com/repos/drupal/core-recommended/zipball/88a4d7fa2d49cec902e37498e94cfdd3eeac8894",
+                "reference": "88a4d7fa2d49cec902e37498e94cfdd3eeac8894",
                 "shasum": ""
             },
             "require": {
                 "asm89/stack-cors": "~v2.4.0",
                 "composer/semver": "~3.4.4",
                 "doctrine/lexer": "~3.0.1",
-                "drupal/core": "11.4.14",
+                "drupal/core": "11.4.15",
                 "egulias/email-validator": "~4.0.4",
                 "justinrainbow/json-schema": "~6.8.2",
                 "marc-mabe/php-enum": "~v4.7.2",
@@ -3174,30 +3169,30 @@
                 "psr/log": "~3.0.2",
                 "ralouphie/getallheaders": "~3.0.3",
                 "revolt/event-loop": "~v1.0.9",
-                "symfony/console": "~v7.4.13",
-                "symfony/dependency-injection": "~v7.4.13",
-                "symfony/deprecation-contracts": "~v3.7.1",
-                "symfony/error-handler": "~v7.4.8",
-                "symfony/event-dispatcher": "~v7.4.9",
-                "symfony/event-dispatcher-contracts": "~v3.7.0",
-                "symfony/filesystem": "~v7.4.23",
-                "symfony/finder": "~v7.4.8",
-                "symfony/http-foundation": "~v7.4.23",
-                "symfony/http-kernel": "~v7.4.23",
-                "symfony/mailer": "~v7.4.12",
-                "symfony/mime": "~v7.4.22",
-                "symfony/process": "~v7.4.13",
-                "symfony/psr-http-message-bridge": "~v7.4.8",
-                "symfony/routing": "~v7.4.23",
-                "symfony/runtime": "~v7.4.13",
-                "symfony/serializer": "~v7.4.23",
-                "symfony/service-contracts": "~v3.7.0",
-                "symfony/string": "~v7.4.13",
-                "symfony/translation-contracts": "~v3.7.0",
-                "symfony/validator": "~v7.4.23",
-                "symfony/var-dumper": "~v7.4.8",
-                "symfony/var-exporter": "~v7.4.9",
-                "symfony/yaml": "~v7.4.23"
+                "symfony/console": "~v7.4.27",
+                "symfony/dependency-injection": "~v7.4.27",
+                "symfony/deprecation-contracts": "~v3.8.1",
+                "symfony/error-handler": "~v7.4.27",
+                "symfony/event-dispatcher": "~v7.4.17",
+                "symfony/event-dispatcher-contracts": "~v3.8.1",
+                "symfony/filesystem": "~v7.4.27",
+                "symfony/finder": "~v7.4.27",
+                "symfony/http-foundation": "~v7.4.27",
+                "symfony/http-kernel": "~v7.4.27",
+                "symfony/mailer": "~v7.4.27",
+                "symfony/mime": "~v7.4.27",
+                "symfony/process": "~v7.4.27",
+                "symfony/psr-http-message-bridge": "~v7.4.27",
+                "symfony/routing": "~v7.4.27",
+                "symfony/runtime": "~v7.4.26",
+                "symfony/serializer": "~v7.4.27",
+                "symfony/service-contracts": "~v3.8.1",
+                "symfony/string": "~v7.4.27",
+                "symfony/translation-contracts": "~v3.8.1",
+                "symfony/validator": "~v7.4.27",
+                "symfony/var-dumper": "~v7.4.26",
+                "symfony/var-exporter": "~v7.4.27",
+                "symfony/yaml": "~v7.4.27"
             },
             "conflict": {
                 "webflo/drupal-core-strict": "*"
@@ -3214,10 +3209,10 @@
             ],
             "description": "Core and its dependencies with known-compatible minor versions. Require this project INSTEAD OF drupal/core.",
             "support": {
-                "source": "https://github.com/drupal/core-recommended/tree/11.4.14"
+                "source": "https://github.com/drupal/core-recommended/tree/11.4.15"
             },
-            "time": "2026-11-25T16:43:05+00:00",
-            "published-time": "2026-11-25T17:05:15+00:00"
+            "time": "2026-12-16T17:12:49+00:00",
+            "published-time": "2026-12-16T17:41:38+00:00"
         },
         {
             "name": "drupal/cshs",
@@ -3793,17 +3788,17 @@
         },
         {
             "name": "drupal/entity_clone",
-            "version": "2.2.0-beta1",
+            "version": "2.2.0-beta2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/entity_clone.git",
-                "reference": "2.2.0-beta1"
+                "reference": "2.2.0-beta2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/entity_clone-2.2.0-beta1.zip",
-                "reference": "2.2.0-beta1",
-                "shasum": "e8af61a662c8954d63317ed9ad44c6046b7859a1"
+                "url": "https://ftp.drupal.org/files/projects/entity_clone-2.2.0-beta2.zip",
+                "reference": "2.2.0-beta2",
+                "shasum": "efbde00fc216b8860dffe7cca8f25e21fd2a93b0"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11"
@@ -3818,8 +3813,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.2.0-beta1",
-                    "datestamp": "1779357305",
+                    "version": "2.2.0-beta2",
+                    "datestamp": "1797269350",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Beta releases are not covered by Drupal security advisories."
@@ -3858,10 +3853,14 @@
             ],
             "description": "Add a clone action for all entities.",
             "homepage": "https://drupal.org/project/entity_clone",
+            "keywords": [
+                "Actively maintained",
+                "Content editing experience"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/entity_clone"
             },
-            "published-time": "2026-05-21T09:54:45+00:00"
+            "published-time": "2026-12-14T17:28:48+00:00"
         },
         {
             "name": "drupal/entity_embed",
@@ -4410,10 +4409,6 @@
                 {
                     "name": "Stalski",
                     "homepage": "https://www.drupal.org/user/322618"
-                },
-                {
-                    "name": "swentel",
-                    "homepage": "https://www.drupal.org/user/107403"
                 }
             ],
             "description": "Provides the field_group module.",
@@ -6257,28 +6252,28 @@
         },
         {
             "name": "drupal/realname",
-            "version": "2.0.1",
+            "version": "2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/realname.git",
-                "reference": "2.0.1"
+                "reference": "2.0.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/realname-2.0.1.zip",
-                "reference": "2.0.1",
-                "shasum": "3e3b78028ceef92874433df6362a0eae7ac696ff"
+                "url": "https://ftp.drupal.org/files/projects/realname-2.0.2.zip",
+                "reference": "2.0.2",
+                "shasum": "71e3cd24e56bdab0fe5391686eec0f5a5f486f1e"
             },
             "require": {
-                "drupal/core": "^8 || ^9 || ^10 || ^11",
+                "drupal/core": "^10.5 || ^11 || ^12",
                 "drupal/token": "^1.0.0-alpha2",
                 "php": ">=8.1"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.1",
-                    "datestamp": "1794419860",
+                    "version": "2.0.2",
+                    "datestamp": "1797367582",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -6329,11 +6324,15 @@
             ],
             "description": "Provides token-based name displays for users.",
             "homepage": "https://www.drupal.org/project/realname",
+            "keywords": [
+                "Access control",
+                "Minimally maintained"
+            ],
             "support": {
                 "source": "https://git.drupal.org/project/realname.git",
                 "issues": "https://www.drupal.org/project/issues/realname"
             },
-            "published-time": "2026-11-10T14:42:48+00:00"
+            "published-time": "2026-12-15T20:46:01+00:00"
         },
         {
             "name": "drupal/redirect",
@@ -6456,6 +6455,10 @@
             ],
             "description": "Automatically assign a role to all new users who register.",
             "homepage": "https://www.drupal.org/project/registration_role",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/registration_role"
             },
@@ -6891,6 +6894,10 @@
             ],
             "description": "Creates a simple hierarchical select widget for taxonomy fields.",
             "homepage": "https://www.drupal.org/project/shs",
+            "keywords": [
+                "Actively maintained",
+                "Content display"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/shs"
             },
@@ -7096,6 +7103,10 @@
             ],
             "description": "Logs how many times content is viewed.",
             "homepage": "https://drupal.org/project/statistics",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/statistics",
                 "docs": "https://www.drupal.org/docs/8/core/modules/statistics/statistics-module-overview",
@@ -7572,6 +7583,10 @@
             ],
             "description": "Defines a field type for telephone numbers.",
             "homepage": "https://drupal.org/project/telephone",
+            "keywords": [
+                "Actively maintained",
+                "Site structure"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/telephone",
                 "issues": "https://drupal.org/project/issues/telephone"
@@ -8278,17 +8293,17 @@
         },
         {
             "name": "drupal/views_bulk_operations",
-            "version": "4.4.10",
+            "version": "4.4.11",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/views_bulk_operations.git",
-                "reference": "4.4.10"
+                "reference": "4.4.11"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/views_bulk_operations-4.4.10.zip",
-                "reference": "4.4.10",
-                "shasum": "bb99cafc93b6244419f1eb6eb5901f4fd7394790"
+                "url": "https://ftp.drupal.org/files/projects/views_bulk_operations-4.4.11.zip",
+                "reference": "4.4.11",
+                "shasum": "acd93b861d09a0480af6dbc1ff4579ca86810f54"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11"
@@ -8308,8 +8323,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "4.4.10",
-                    "datestamp": "1796996695",
+                    "version": "4.4.11",
+                    "datestamp": "1797412418",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8345,7 +8360,7 @@
                 "issues": "https://www.drupal.org/project/issues/views_bulk_operations?version=any_4.",
                 "docs": "https://www.drupal.org/docs/contributed-modules/views-bulk-operations-vbo"
             },
-            "published-time": "2026-12-11T13:44:34+00:00"
+            "published-time": "2026-12-16T09:13:18+00:00"
         },
         {
             "name": "drupal/views_data_export",
@@ -9007,16 +9022,16 @@
         },
         {
             "name": "firebase/php-jwt",
-            "version": "v7.3.0",
+            "version": "v7.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/php-jwt.git",
-                "reference": "80013d089d8de1b69c8cf4b495d44c11738d8ef3"
+                "reference": "3fa0862d301f0a84395ae359332315206ae64bf3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/80013d089d8de1b69c8cf4b495d44c11738d8ef3",
-                "reference": "80013d089d8de1b69c8cf4b495d44c11738d8ef3",
+                "url": "https://api.github.com/repos/googleapis/php-jwt/zipball/3fa0862d301f0a84395ae359332315206ae64bf3",
+                "reference": "3fa0862d301f0a84395ae359332315206ae64bf3",
                 "shasum": ""
             },
             "require": {
@@ -9075,10 +9090,10 @@
             ],
             "support": {
                 "issues": "https://github.com/googleapis/php-jwt/issues",
-                "source": "https://github.com/googleapis/php-jwt/tree/v7.3.0"
+                "source": "https://github.com/googleapis/php-jwt/tree/v7.3.1"
             },
-            "time": "2026-12-09T00:57:42+00:00",
-            "published-time": "2026-12-09T01:22:25+00:00"
+            "time": "2026-12-16T02:48:32+00:00",
+            "published-time": "2026-12-16T02:57:56+00:00"
         },
         {
             "name": "giggsey/libphonenumber-for-php",
@@ -9329,22 +9344,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.18.0",
+            "version": "7.19.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "fbb22db4a1b4619163a68dc1a7e9ff24efac63f0"
+                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbb22db4a1b4619163a68dc1a7e9ff24efac63f0",
-                "reference": "fbb22db4a1b4619163a68dc1a7e9ff24efac63f0",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
+                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "guzzlehttp/promises": "^2.6.2",
-                "guzzlehttp/psr7": "^2.13.7",
+                "guzzlehttp/psr7": "^2.13.8",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -9437,7 +9452,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.18.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.0"
             },
             "funding": [
                 {
@@ -9453,8 +9468,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T17:25:01+00:00",
-            "published-time": "2026-12-10T17:25:51+00:00"
+            "time": "2026-12-15T23:25:19+00:00",
+            "published-time": "2026-12-15T23:25:55+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -9543,16 +9558,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.7",
+            "version": "2.13.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb"
+                "reference": "18359f9bc85cd6827f5dc59fc820499fc2ddd9f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/efbd6638fa19e42cefbe89ed4f3467ed473991bb",
-                "reference": "efbd6638fa19e42cefbe89ed4f3467ed473991bb",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/18359f9bc85cd6827f5dc59fc820499fc2ddd9f3",
+                "reference": "18359f9bc85cd6827f5dc59fc820499fc2ddd9f3",
                 "shasum": ""
             },
             "require": {
@@ -9642,7 +9657,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.7"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.8"
             },
             "funding": [
                 {
@@ -9658,8 +9673,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-06T00:13:21+00:00",
-            "published-time": "2026-12-06T00:14:32+00:00"
+            "time": "2026-12-15T23:17:28+00:00",
+            "published-time": "2026-12-15T23:18:08+00:00"
         },
         {
             "name": "halaxa/json-machine",
@@ -10776,16 +10791,16 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-adapter-ckfinder",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-adapter-ckfinder/-/ckeditor5-adapter-ckfinder-49.2.0.tgz",
-                "shasum": "5c16b8f9b68b0c2e6210b20cf7bedee53c569ab8"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-adapter-ckfinder/-/ckeditor5-adapter-ckfinder-49.2.1.tgz",
+                "shasum": "0278e25ff594bc617c9bee6934713fea0e3270ef"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-upload": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-upload": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -10794,18 +10809,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-alignment",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-alignment/-/ckeditor5-alignment-49.2.0.tgz",
-                "shasum": "489696b9b4e9f7512636cfe84cc7e133692a793c"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-alignment/-/ckeditor5-alignment-49.2.1.tgz",
+                "shasum": "6f0e7a0cdf1f3c8e75919d61162f00dd31e34fff"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -10814,18 +10829,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-autoformat",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-autoformat/-/ckeditor5-autoformat-49.2.0.tgz",
-                "shasum": "8d9c291131a7912a03d8756407f04b83b7f5ad70"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-autoformat/-/ckeditor5-autoformat-49.2.1.tgz",
+                "shasum": "86ec1153d4d532749ac309a808dff5796de9abdf"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-heading": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-heading": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -10834,16 +10849,16 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-autosave",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-autosave/-/ckeditor5-autosave-49.2.0.tgz",
-                "shasum": "f0061c565299d492d041ea1cc6f0ed8b22dd791f"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-autosave/-/ckeditor5-autosave-49.2.1.tgz",
+                "shasum": "d31373e75f612add218afd8fca36d19608f793ca"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -10853,19 +10868,19 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-basic-styles",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-basic-styles/-/ckeditor5-basic-styles-49.2.0.tgz",
-                "shasum": "8d99ab2301b2977b8fa0907d01ea7561bc62ea13"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-basic-styles/-/ckeditor5-basic-styles-49.2.1.tgz",
+                "shasum": "8d16fee2ac7e04ff97590bde8ea8f6c1e8242a0a"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -10874,20 +10889,20 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-block-quote",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-block-quote/-/ckeditor5-block-quote-49.2.0.tgz",
-                "shasum": "1ad250685257a60cad7ffa0b0d1e0c63195f6219"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-block-quote/-/ckeditor5-block-quote-49.2.1.tgz",
+                "shasum": "7a6bec47ccfa6be1db00bb4a9043a5a41018959c"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -10896,21 +10911,21 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-bookmark",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-bookmark/-/ckeditor5-bookmark-49.2.0.tgz",
-                "shasum": "d37a3cdf02fad129ce157a55c03b0604fa132669"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-bookmark/-/ckeditor5-bookmark-49.2.1.tgz",
+                "shasum": "b496d7066a048a93c8b6905f584d23e75a74ddc3"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-link": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-link": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -10919,23 +10934,23 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-ckbox",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-ckbox/-/ckeditor5-ckbox-49.2.0.tgz",
-                "shasum": "ee9500a11b0d8af3492dd85a75ffec5add0a3e5d"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-ckbox/-/ckeditor5-ckbox-49.2.1.tgz",
+                "shasum": "1ca311178e73b53202ed482dbf7048969c01287a"
             },
             "require": {
                 "npm-asset/blurhash": "2.0.5",
-                "npm-asset/ckeditor--ckeditor5-cloud-services": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-image": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-link": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-upload": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-cloud-services": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-image": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-link": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-upload": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -10945,20 +10960,20 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-ckfinder",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-ckfinder/-/ckeditor5-ckfinder-49.2.0.tgz",
-                "shasum": "a448770f89434810d1b51d8c8029bc3ef5d1618d"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-ckfinder/-/ckeditor5-ckfinder-49.2.1.tgz",
+                "shasum": "d2bc68190c722b0cffa94b9c5d5a9c8a848afe16"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-adapter-ckfinder": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-image": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-link": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-adapter-ckfinder": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-image": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-link": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -10967,18 +10982,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-clipboard",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-clipboard/-/ckeditor5-clipboard-49.2.0.tgz",
-                "shasum": "dc8c8805e66bda1f60bdb30cf1b4c67a412f7ab4"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-clipboard/-/ckeditor5-clipboard-49.2.1.tgz",
+                "shasum": "c69bb38d45db7b3eb2adf704d869aa0b9d40feb9"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -10988,16 +11003,16 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-cloud-services",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-cloud-services/-/ckeditor5-cloud-services-49.2.0.tgz",
-                "shasum": "9a1c8691f863cf7bf323ca5b3909dc4930a5bee6"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-cloud-services/-/ckeditor5-cloud-services-49.2.1.tgz",
+                "shasum": "523a433ba67107bcceeaae5a6539ebb88c65f082"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-upload": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-upload": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11006,20 +11021,20 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-code-block",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-code-block/-/ckeditor5-code-block-49.2.0.tgz",
-                "shasum": "03d1255eca919f243f4cb80278bc0cc3e0e79377"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-code-block/-/ckeditor5-code-block-49.2.1.tgz",
+                "shasum": "ad040d8102709ac3b17e010cf749e3c0337ec3fe"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11028,16 +11043,16 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-core",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-core/-/ckeditor5-core-49.2.0.tgz",
-                "shasum": "7dafbf708542109d6b5bbddb9f5be1eca592b243"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-core/-/ckeditor5-core-49.2.1.tgz",
+                "shasum": "c402b0c99fbc7c48da973831faecedad128f9178"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11047,18 +11062,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-easy-image",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-easy-image/-/ckeditor5-easy-image-49.2.0.tgz",
-                "shasum": "de195141dc2be7f30537ee27f1a3b288b22feeb1"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-easy-image/-/ckeditor5-easy-image-49.2.1.tgz",
+                "shasum": "804af3353d4672c7cfd5abe94e33d939a0da2cd3"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-cloud-services": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-image": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-upload": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-cloud-services": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-image": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-upload": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11067,17 +11082,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-editor-balloon",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-balloon/-/ckeditor5-editor-balloon-49.2.0.tgz",
-                "shasum": "577a4c6b52aaee33b1023aca704474a6d1c8f5fc"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-balloon/-/ckeditor5-editor-balloon-49.2.1.tgz",
+                "shasum": "55e86a2f374f0648553dacb1da0dfa23a25bbb4d"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11087,17 +11102,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-editor-classic",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-classic/-/ckeditor5-editor-classic-49.2.0.tgz",
-                "shasum": "24f863452e809310ba27ba221cf26e2e55eeebb1"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-classic/-/ckeditor5-editor-classic-49.2.1.tgz",
+                "shasum": "aa0bed00155adb31f22716faf076f2ac17072c64"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11107,17 +11122,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-editor-decoupled",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-decoupled/-/ckeditor5-editor-decoupled-49.2.0.tgz",
-                "shasum": "d72730203f75bfdb25a48b26a55abd9b44dc98e4"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-decoupled/-/ckeditor5-editor-decoupled-49.2.1.tgz",
+                "shasum": "bbc892247dc3b59efaa4fd6c9c8ce391b789e2a2"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11127,17 +11142,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-editor-inline",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-inline/-/ckeditor5-editor-inline-49.2.0.tgz",
-                "shasum": "a936f4ba019f0544b00abf822015f1120ff52375"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-inline/-/ckeditor5-editor-inline-49.2.1.tgz",
+                "shasum": "6f12096fb845f12792811354a692549ed7af2615"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11147,17 +11162,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-editor-multi-root",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-multi-root/-/ckeditor5-editor-multi-root-49.2.0.tgz",
-                "shasum": "42d1208967353a4a9b77a6f7416250d08c09c8a5"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-editor-multi-root/-/ckeditor5-editor-multi-root-49.2.1.tgz",
+                "shasum": "96629e5041a3f20a176cee8b5332930dd71bd7bd"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11167,19 +11182,19 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-emoji",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-emoji/-/ckeditor5-emoji-49.2.0.tgz",
-                "shasum": "37a67e9507d12d5866707c587131f112e9c49c2e"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-emoji/-/ckeditor5-emoji-49.2.1.tgz",
+                "shasum": "711b156a5e657926f0efc97055d380de15426ab1"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-mention": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-mention": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0",
                 "npm-asset/fuzzysort": "3.1.0"
             },
@@ -11190,14 +11205,14 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-engine",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-engine/-/ckeditor5-engine-49.2.0.tgz",
-                "shasum": "6a1918180dcd5716b62875c46d61f01637abbcd7"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-engine/-/ckeditor5-engine-49.2.1.tgz",
+                "shasum": "23d18d4a770480b48b4111f91d9fdd457d3dedcc"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11207,16 +11222,16 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-enter",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-enter/-/ckeditor5-enter-49.2.0.tgz",
-                "shasum": "7437bc1e1ea21a0679f67ca2c7c7b85088e5e799"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-enter/-/ckeditor5-enter-49.2.1.tgz",
+                "shasum": "2d1083391f1a81ed024923c54e4b58ae73956a90"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11225,20 +11240,20 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-essentials",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-essentials/-/ckeditor5-essentials-49.2.0.tgz",
-                "shasum": "1915321b77007da66bde13b6d4173bf0712268e4"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-essentials/-/ckeditor5-essentials-49.2.1.tgz",
+                "shasum": "07773bb5ce8c76ed75959f3b484f5e75d8cbae70"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-select-all": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-undo": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-select-all": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-undo": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11247,18 +11262,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-find-and-replace",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-find-and-replace/-/ckeditor5-find-and-replace-49.2.0.tgz",
-                "shasum": "095383188ce04e8d44077f3fb4e17e195ede325b"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-find-and-replace/-/ckeditor5-find-and-replace-49.2.1.tgz",
+                "shasum": "e0cf6adf7581f46bf0e2f4faa8ade810c6357789"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11268,18 +11283,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-font",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-font/-/ckeditor5-font-49.2.0.tgz",
-                "shasum": "e54ae9d3c0fcba69c3110bdfdcda1fa23ccfa64a"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-font/-/ckeditor5-font-49.2.1.tgz",
+                "shasum": "3f885a583e7d98e3ea94e63784960dbc8c62ed1c"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11288,19 +11303,19 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-fullscreen",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-fullscreen/-/ckeditor5-fullscreen-49.2.0.tgz",
-                "shasum": "2e3f5c5f4e67b409d74117b8443852f74c826394"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-fullscreen/-/ckeditor5-fullscreen-49.2.1.tgz",
+                "shasum": "fdfacd2ed27d4bfa199fd776dca18909e4132408"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-editor-classic": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-editor-decoupled": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-editor-classic": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-editor-decoupled": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11309,20 +11324,20 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-heading",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-heading/-/ckeditor5-heading-49.2.0.tgz",
-                "shasum": "1c5dbdca904f60f88b93eeafac6a621cd35741f2"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-heading/-/ckeditor5-heading-49.2.1.tgz",
+                "shasum": "591d0b0d12e7cb16b9f78d163cb05b8c67571d5d"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-paragraph": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-paragraph": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11331,18 +11346,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-highlight",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-highlight/-/ckeditor5-highlight-49.2.0.tgz",
-                "shasum": "059a131320df91bffce44c4f67b19fbad2cc0c34"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-highlight/-/ckeditor5-highlight-49.2.1.tgz",
+                "shasum": "a37fa2302cf94c98aaad19057984528ced3c8d56"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11351,19 +11366,19 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-horizontal-line",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-horizontal-line/-/ckeditor5-horizontal-line-49.2.0.tgz",
-                "shasum": "651436f0e0b4b2d842685f3a63eea81ce40305f5"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-horizontal-line/-/ckeditor5-horizontal-line-49.2.1.tgz",
+                "shasum": "fdc5cd9465b49d39b29780e8126a39d215f567a9"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11372,19 +11387,19 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-html-embed",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-html-embed/-/ckeditor5-html-embed-49.2.0.tgz",
-                "shasum": "476811f36816937090ac4d3a803f0a0b138f99fc"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-html-embed/-/ckeditor5-html-embed-49.2.1.tgz",
+                "shasum": "4abdefbf9a541d992c5b48a121380f1ed0326551"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11393,24 +11408,24 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-html-support",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-html-support/-/ckeditor5-html-support-49.2.0.tgz",
-                "shasum": "60f5df1ede141da297ecd0d94a4f8aecac162ff8"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-html-support/-/ckeditor5-html-support-49.2.1.tgz",
+                "shasum": "6c8b9a40bf8171e606ce35567fe44573ab2ff94e"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-heading": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-image": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-list": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-remove-format": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-table": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-heading": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-image": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-list": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-remove-format": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-table": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11420,11 +11435,11 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-icons",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-icons/-/ckeditor5-icons-49.2.0.tgz",
-                "shasum": "a15fb7c6fedc5ed647e147dd81598298a4162fd9"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-icons/-/ckeditor5-icons-49.2.1.tgz",
+                "shasum": "73c7a14822f3744199d0e1ad061afdc51bf38e18"
             },
             "type": "npm-asset",
             "license": [
@@ -11433,23 +11448,23 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-image",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-image/-/ckeditor5-image-49.2.0.tgz",
-                "shasum": "58ab4278521b86695db4d8bfad5d5fcbbc057608"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-image/-/ckeditor5-image-49.2.1.tgz",
+                "shasum": "d1164cf568f30c5a24fdb2f151e90b286fb76ff0"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-undo": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-upload": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-undo": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-upload": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11459,20 +11474,20 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-indent",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-indent/-/ckeditor5-indent-49.2.0.tgz",
-                "shasum": "0b38e0bfc2bb1d43385b169b06a6624751905042"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-indent/-/ckeditor5-indent-49.2.1.tgz",
+                "shasum": "d4dc68ff97db64c0cdbd4664ae1cefd4c5c6742c"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-heading": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-list": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-heading": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-list": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11481,17 +11496,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-language",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-language/-/ckeditor5-language-49.2.0.tgz",
-                "shasum": "599e49b2bf287dd97056a50be94ee567477b1594"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-language/-/ckeditor5-language-49.2.1.tgz",
+                "shasum": "3da4f536471fd974dfbbbb5f01b8fcd9cdfa9a25"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11500,23 +11515,23 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-link",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-link/-/ckeditor5-link-49.2.0.tgz",
-                "shasum": "32c484c3c959a18eb87ed008b1ed466ec29037a0"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-link/-/ckeditor5-link-49.2.1.tgz",
+                "shasum": "002e3c112d9c1e9b4971e9168cc3f3772849d7db"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-image": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-image": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11526,22 +11541,22 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-list",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-list/-/ckeditor5-list-49.2.0.tgz",
-                "shasum": "b32ee7a113dbbcddfbf8915d7fefb025f17ac4d4"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-list/-/ckeditor5-list-49.2.1.tgz",
+                "shasum": "6adea3dcbb01abbe901aab028e1515edba59ec5c"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-font": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-font": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11551,17 +11566,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-markdown-gfm",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-markdown-gfm/-/ckeditor5-markdown-gfm-49.2.0.tgz",
-                "shasum": "27ce1273fceb6b857e9b6dfe1076f695a1d94dfc"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-markdown-gfm/-/ckeditor5-markdown-gfm-49.2.1.tgz",
+                "shasum": "e3cace4e674aa65feb48852e6e2e32eedd98536b"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/hast-util-from-dom": "5.0.1",
                 "npm-asset/hast-util-to-html": "9.0.5",
                 "npm-asset/hastscript": "9.0.1",
@@ -11582,22 +11597,22 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-media-embed",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-media-embed/-/ckeditor5-media-embed-49.2.0.tgz",
-                "shasum": "390135ecf46458f2164723f6de2837373816ce96"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-media-embed/-/ckeditor5-media-embed-49.2.1.tgz",
+                "shasum": "3ee55b8d4ed6ce0b2400c966a09ec2cd7c69887c"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-undo": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-undo": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11606,18 +11621,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-mention",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-mention/-/ckeditor5-mention-49.2.0.tgz",
-                "shasum": "f9675d27b7b8c9ced23ae16e7f242ba4e33a7249"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-mention/-/ckeditor5-mention-49.2.1.tgz",
+                "shasum": "d26c94afc46fb3f6d07140e7b611d4de44e74e07"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11627,17 +11642,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-minimap",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-minimap/-/ckeditor5-minimap-49.2.0.tgz",
-                "shasum": "30344e9af8d7e2eff6389a26f4fc6b0bce9a5c47"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-minimap/-/ckeditor5-minimap-49.2.1.tgz",
+                "shasum": "2d7de206050b125c53aad29861dfa6e01f1924d8"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11646,19 +11661,19 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-page-break",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-page-break/-/ckeditor5-page-break-49.2.0.tgz",
-                "shasum": "80427af79aef35df8c9e28432250f5fb53bb5fff"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-page-break/-/ckeditor5-page-break-49.2.1.tgz",
+                "shasum": "8f9204df38ce634624802a6d494d4581634528a8"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11667,18 +11682,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-paragraph",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-paragraph/-/ckeditor5-paragraph-49.2.0.tgz",
-                "shasum": "f4784159b4508cb979f2fd33204fff55a62a4257"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-paragraph/-/ckeditor5-paragraph-49.2.1.tgz",
+                "shasum": "d6a5a29433f0b6ff46cdc10c11646bba71e3423d"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11687,17 +11702,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-paste-from-office",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-paste-from-office/-/ckeditor5-paste-from-office-49.2.0.tgz",
-                "shasum": "321ad5d1667224d3ab5674317bb791a0113b5889"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-paste-from-office/-/ckeditor5-paste-from-office-49.2.1.tgz",
+                "shasum": "00512a54fdb62cef2efa79fc1aa88d8144a716f8"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11706,18 +11721,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-remove-format",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-remove-format/-/ckeditor5-remove-format-49.2.0.tgz",
-                "shasum": "0d6965356271aa84464ce8e3cd710f1f1da678ca"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-remove-format/-/ckeditor5-remove-format-49.2.1.tgz",
+                "shasum": "d54bff48c2ee3e0e4152de8b388e775b9f10fa2b"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11726,20 +11741,20 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-restricted-editing",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-restricted-editing/-/ckeditor5-restricted-editing-49.2.0.tgz",
-                "shasum": "7ff2a1235024e4b0fede35328670ff5e80b9cc99"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-restricted-editing/-/ckeditor5-restricted-editing-49.2.1.tgz",
+                "shasum": "61d9cc1163ed3ed9b888e627a1f8093160254a76"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11748,18 +11763,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-select-all",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-select-all/-/ckeditor5-select-all-49.2.0.tgz",
-                "shasum": "edf5dede894cebd24b1a07b01515537670ddd085"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-select-all/-/ckeditor5-select-all-49.2.1.tgz",
+                "shasum": "7b96022afeabd614a1d2a135792d349ccd2c7d05"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11768,18 +11783,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-show-blocks",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-show-blocks/-/ckeditor5-show-blocks-49.2.0.tgz",
-                "shasum": "4c31a6b316d832a68db9427c11bdc139f8404487"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-show-blocks/-/ckeditor5-show-blocks-49.2.1.tgz",
+                "shasum": "f4bd5e8f2e4fc9ad3278f531e4daae7004b4127e"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11788,17 +11803,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-source-editing",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-source-editing/-/ckeditor5-source-editing-49.2.0.tgz",
-                "shasum": "cd0696a81c15d7bb33831e5c72a4c8de188aea48"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-source-editing/-/ckeditor5-source-editing-49.2.1.tgz",
+                "shasum": "0c72a568b20a6acf8b32b802a45d80b5ae7da487"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11807,18 +11822,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-special-characters",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-special-characters/-/ckeditor5-special-characters-49.2.0.tgz",
-                "shasum": "3749b3343f6d32a78e0bd9aeab7cef9335e0238b"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-special-characters/-/ckeditor5-special-characters-49.2.1.tgz",
+                "shasum": "47407c9e87ab67c42f039ac9e995b0fa3b595b72"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11827,21 +11842,21 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-style",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-style/-/ckeditor5-style-49.2.0.tgz",
-                "shasum": "f1fd90f4986be00e2126fcb5d4880e19a986bb2f"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-style/-/ckeditor5-style-49.2.1.tgz",
+                "shasum": "ccdf0d562046d1a7077cdea2b45e26aa6cec929e"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-html-support": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-list": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-table": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-html-support": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-list": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-table": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11851,22 +11866,22 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-table",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-table/-/ckeditor5-table-49.2.0.tgz",
-                "shasum": "05164825e00e80e6de4b5b4369d4b9a93c2f5bb4"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-table/-/ckeditor5-table-49.2.1.tgz",
+                "shasum": "8d5cc26cd49010d5f5d8b3f507a3b6747e6d3807"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11876,16 +11891,16 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-typing",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-typing/-/ckeditor5-typing-49.2.0.tgz",
-                "shasum": "18e7662d513c46fa35e1387c2c75cb5fb6b9076d"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-typing/-/ckeditor5-typing-49.2.1.tgz",
+                "shasum": "7183b66ce784b9c3313590a523170e554e4ed755"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11895,18 +11910,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-ui",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-ui/-/ckeditor5-ui-49.2.0.tgz",
-                "shasum": "901d64fa50c0a7a0500fe7a4f3eff61983d9458f"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-ui/-/ckeditor5-ui-49.2.1.tgz",
+                "shasum": "9730c44453b0b50ae96c9fcf45f2cced8a8afbeb"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-editor-multi-root": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-editor-multi-root": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/color-convert": "3.1.0",
                 "npm-asset/color-parse": "2.0.2",
                 "npm-asset/es-toolkit": "1.52.0",
@@ -11920,18 +11935,18 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-undo",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-undo/-/ckeditor5-undo-49.2.0.tgz",
-                "shasum": "1c9e968817ce1ee5ddd9d4ea9c6983ef462a17b8"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-undo/-/ckeditor5-undo-49.2.1.tgz",
+                "shasum": "b61636d9c22f6504bb4671970dfb986a7aa00724"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11940,15 +11955,15 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-upload",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-upload/-/ckeditor5-upload-49.2.0.tgz",
-                "shasum": "49b991a969997f50c088555cc97b70d682c368a6"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-upload/-/ckeditor5-upload-49.2.1.tgz",
+                "shasum": "cc89d93ce6398fe49f522712c7a51cb9e318058d"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -11957,14 +11972,14 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-utils",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-utils/-/ckeditor5-utils-49.2.0.tgz",
-                "shasum": "7927800f988244e91f08bac662f6da612c09ab9c"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-utils/-/ckeditor5-utils-49.2.1.tgz",
+                "shasum": "abb9024192697a9937551a9116fb638de8a8ed63"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11974,20 +11989,20 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-widget",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-widget/-/ckeditor5-widget-49.2.0.tgz",
-                "shasum": "149deca9a94f4479b58a169471731a5bebacb2b8"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-widget/-/ckeditor5-widget-49.2.1.tgz",
+                "shasum": "6e66d4fcb47994314809411c9c0a6499805934e1"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -11997,17 +12012,17 @@
         },
         {
             "name": "npm-asset/ckeditor--ckeditor5-word-count",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-word-count/-/ckeditor5-word-count-49.2.0.tgz",
-                "shasum": "edddcc75b716c408dfcd87922b1d6305ff1b4fef"
+                "url": "https://registry.npmjs.org/@ckeditor/ckeditor5-word-count/-/ckeditor5-word-count-49.2.1.tgz",
+                "shasum": "b337c569a365fb0b82ca5fdf3e4ec3ed3ae1987d"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
                 "npm-asset/es-toolkit": "1.52.0"
             },
             "type": "npm-asset",
@@ -12017,72 +12032,72 @@
         },
         {
             "name": "npm-asset/ckeditor5",
-            "version": "49.2.0",
+            "version": "49.2.1",
             "dist": {
                 "type": "tar",
-                "url": "https://registry.npmjs.org/ckeditor5/-/ckeditor5-49.2.0.tgz",
-                "shasum": "89a77ae823aba352f1ad0d989ad9ea9aebeb9a31"
+                "url": "https://registry.npmjs.org/ckeditor5/-/ckeditor5-49.2.1.tgz",
+                "shasum": "30a649c8b1bf69c8cbd190d5c1996774368fec55"
             },
             "require": {
-                "npm-asset/ckeditor--ckeditor5-adapter-ckfinder": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-alignment": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-autoformat": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-autosave": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-basic-styles": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-block-quote": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-bookmark": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ckbox": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ckfinder": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-cloud-services": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-code-block": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-core": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-easy-image": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-editor-balloon": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-editor-classic": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-editor-decoupled": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-editor-inline": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-editor-multi-root": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-emoji": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-engine": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-enter": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-essentials": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-find-and-replace": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-font": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-fullscreen": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-heading": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-highlight": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-horizontal-line": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-html-embed": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-html-support": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-icons": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-image": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-indent": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-language": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-link": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-list": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-markdown-gfm": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-media-embed": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-mention": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-minimap": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-page-break": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-paragraph": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-paste-from-office": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-remove-format": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-restricted-editing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-select-all": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-show-blocks": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-source-editing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-special-characters": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-style": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-table": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-typing": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-ui": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-undo": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-upload": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-utils": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-widget": "49.2.0",
-                "npm-asset/ckeditor--ckeditor5-word-count": "49.2.0"
+                "npm-asset/ckeditor--ckeditor5-adapter-ckfinder": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-alignment": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-autoformat": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-autosave": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-basic-styles": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-block-quote": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-bookmark": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ckbox": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ckfinder": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-clipboard": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-cloud-services": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-code-block": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-core": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-easy-image": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-editor-balloon": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-editor-classic": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-editor-decoupled": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-editor-inline": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-editor-multi-root": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-emoji": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-engine": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-enter": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-essentials": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-find-and-replace": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-font": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-fullscreen": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-heading": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-highlight": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-horizontal-line": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-html-embed": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-html-support": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-icons": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-image": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-indent": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-language": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-link": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-list": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-markdown-gfm": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-media-embed": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-mention": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-minimap": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-page-break": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-paragraph": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-paste-from-office": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-remove-format": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-restricted-editing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-select-all": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-show-blocks": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-source-editing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-special-characters": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-style": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-table": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-typing": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-ui": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-undo": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-upload": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-utils": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-widget": "49.2.1",
+                "npm-asset/ckeditor--ckeditor5-word-count": "49.2.1"
             },
             "type": "npm-asset",
             "license": [
@@ -15596,29 +15611,33 @@
         },
         {
             "name": "symfony/cache",
-            "version": "v8.0.15",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/cache.git",
-                "reference": "3e9c898a1c2d78661676befcc2f9dd610c56c9dd"
+                "reference": "3c9eab0b094f9eb899272342fc7cef9be2593427"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/cache/zipball/3e9c898a1c2d78661676befcc2f9dd610c56c9dd",
-                "reference": "3e9c898a1c2d78661676befcc2f9dd610c56c9dd",
+                "url": "https://api.github.com/repos/symfony/cache/zipball/3c9eab0b094f9eb899272342fc7cef9be2593427",
+                "reference": "3c9eab0b094f9eb899272342fc7cef9be2593427",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.4",
+                "php": ">=8.2",
                 "psr/cache": "^2.0|^3.0",
                 "psr/log": "^1.1|^2|^3",
                 "symfony/cache-contracts": "^3.6",
+                "symfony/deprecation-contracts": "^2.5|^3",
                 "symfony/service-contracts": "^2.5|^3",
-                "symfony/var-exporter": "^7.4|^8.0"
+                "symfony/var-exporter": "^6.4|^7.0|^8.0"
             },
             "conflict": {
-                "ext-redis": "<6.1",
-                "ext-relay": "<0.12.1"
+                "doctrine/dbal": "<3.6",
+                "ext-relay": "<0.12.1",
+                "symfony/dependency-injection": "<6.4",
+                "symfony/http-kernel": "<6.4",
+                "symfony/var-dumper": "<6.4"
             },
             "provide": {
                 "psr/cache-implementation": "2.0|3.0",
@@ -15626,17 +15645,17 @@
                 "symfony/cache-implementation": "1.1|2.0|3.0"
             },
             "require-dev": {
-                "cache/integration-tests": "dev-master",
-                "doctrine/dbal": "^4.3",
+                "cache/integration-tests": "^1.0.3",
+                "doctrine/dbal": "^3.6|^4",
                 "predis/predis": "^1.1|^2.0",
                 "psr/simple-cache": "^1.0|^2.0|^3.0",
-                "symfony/clock": "^7.4|^8.0",
-                "symfony/config": "^7.4|^8.0",
-                "symfony/dependency-injection": "^7.4|^8.0",
-                "symfony/filesystem": "^7.4|^8.0",
-                "symfony/http-kernel": "^7.4|^8.0",
-                "symfony/messenger": "^7.4|^8.0",
-                "symfony/var-dumper": "^7.4|^8.0"
+                "symfony/clock": "^6.4|^7.0|^8.0",
+                "symfony/config": "^6.4|^7.0|^8.0",
+                "symfony/dependency-injection": "^6.4|^7.0|^8.0",
+                "symfony/filesystem": "^6.4|^7.0|^8.0",
+                "symfony/http-kernel": "^6.4|^7.0|^8.0",
+                "symfony/messenger": "^6.4|^7.0|^8.0",
+                "symfony/var-dumper": "^6.4|^7.0|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -15671,7 +15690,7 @@
                 "psr6"
             ],
             "support": {
-                "source": "https://github.com/symfony/cache/tree/v8.0.15"
+                "source": "https://github.com/symfony/cache/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -15691,8 +15710,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-29T04:09:38+00:00",
-            "published-time": "2026-07-29T11:49:00+00:00"
+            "time": "2026-12-16T07:05:10+00:00",
+            "published-time": "2026-12-16T08:29:38+00:00"
         },
         {
             "name": "symfony/cache-contracts",
@@ -15777,16 +15796,16 @@
         },
         {
             "name": "symfony/console",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "5dc42b72c650e55d8f764be7883e45e94f82c6e9"
+                "reference": "a5f72697a935ddf0a5ed58ce61f457a8a5c796e6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/5dc42b72c650e55d8f764be7883e45e94f82c6e9",
-                "reference": "5dc42b72c650e55d8f764be7883e45e94f82c6e9",
+                "url": "https://api.github.com/repos/symfony/console/zipball/a5f72697a935ddf0a5ed58ce61f457a8a5c796e6",
+                "reference": "a5f72697a935ddf0a5ed58ce61f457a8a5c796e6",
                 "shasum": ""
             },
             "require": {
@@ -15851,7 +15870,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v7.4.26"
+                "source": "https://github.com/symfony/console/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -15871,21 +15890,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T10:27:32+00:00",
-            "published-time": "2026-12-10T12:09:20+00:00"
+            "time": "2026-12-15T12:39:00+00:00",
+            "published-time": "2026-12-16T08:29:45+00:00"
         },
         {
             "name": "symfony/dependency-injection",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/dependency-injection.git",
-                "reference": "b8303bd938d362446e1d3a8fac57becf145db951"
+                "reference": "c80ad85acc23479715f56ddc106a77ebb365ac09"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/dependency-injection/zipball/b8303bd938d362446e1d3a8fac57becf145db951",
-                "reference": "b8303bd938d362446e1d3a8fac57becf145db951",
+                "url": "https://api.github.com/repos/symfony/dependency-injection/zipball/c80ad85acc23479715f56ddc106a77ebb365ac09",
+                "reference": "c80ad85acc23479715f56ddc106a77ebb365ac09",
                 "shasum": ""
             },
             "require": {
@@ -15936,7 +15955,7 @@
             "description": "Allows you to standardize and centralize the way objects are constructed in your application",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/dependency-injection/tree/v7.4.26"
+                "source": "https://github.com/symfony/dependency-injection/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -15956,21 +15975,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-09T22:35:39+00:00",
-            "published-time": "2026-12-10T12:10:08+00:00"
+            "time": "2026-12-15T10:36:03+00:00",
+            "published-time": "2026-12-16T08:30:17+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
-            "version": "v3.7.1",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/deprecation-contracts.git",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d"
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/f3202fa1b5097b0af062dc978b32ecf63404e31d",
-                "reference": "f3202fa1b5097b0af062dc978b32ecf63404e31d",
+                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/feb1edf4e546af3b85c5caebe8359a20db230ca3",
+                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3",
                 "shasum": ""
             },
             "require": {
@@ -15983,7 +16002,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -16008,7 +16027,7 @@
             "description": "A generic function and convention to trigger deprecation notices",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/deprecation-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -16028,21 +16047,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:23:12+00:00",
-            "published-time": "2026-06-27T21:46:34+00:00"
+            "time": "2026-09-16T14:15:10+00:00",
+            "published-time": "2026-11-04T11:25:34+00:00"
         },
         {
             "name": "symfony/error-handler",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/error-handler.git",
-                "reference": "da0f5fb85445b2491dca8ab8807b1a32ad09611e"
+                "reference": "8f4b1a67cce4706fe90e591caaeaf3982697d90b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/error-handler/zipball/da0f5fb85445b2491dca8ab8807b1a32ad09611e",
-                "reference": "da0f5fb85445b2491dca8ab8807b1a32ad09611e",
+                "url": "https://api.github.com/repos/symfony/error-handler/zipball/8f4b1a67cce4706fe90e591caaeaf3982697d90b",
+                "reference": "8f4b1a67cce4706fe90e591caaeaf3982697d90b",
                 "shasum": ""
             },
             "require": {
@@ -16091,7 +16110,7 @@
             "description": "Provides tools to manage errors and ease debugging PHP code",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/error-handler/tree/v7.4.26"
+                "source": "https://github.com/symfony/error-handler/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -16111,8 +16130,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-09T21:30:22+00:00",
-            "published-time": "2026-12-10T12:09:10+00:00"
+            "time": "2026-12-15T18:49:24+00:00",
+            "published-time": "2026-12-16T08:29:22+00:00"
         },
         {
             "name": "symfony/event-dispatcher",
@@ -16202,16 +16221,16 @@
         },
         {
             "name": "symfony/event-dispatcher-contracts",
-            "version": "v3.7.1",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/event-dispatcher-contracts.git",
-                "reference": "c7de7a00ffb67842132da02ea92988a39ccd9f4e"
+                "reference": "658e29751424da3ef4758c60f769e59d1b2981eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/event-dispatcher-contracts/zipball/c7de7a00ffb67842132da02ea92988a39ccd9f4e",
-                "reference": "c7de7a00ffb67842132da02ea92988a39ccd9f4e",
+                "url": "https://api.github.com/repos/symfony/event-dispatcher-contracts/zipball/658e29751424da3ef4758c60f769e59d1b2981eb",
+                "reference": "658e29751424da3ef4758c60f769e59d1b2981eb",
                 "shasum": ""
             },
             "require": {
@@ -16225,7 +16244,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -16258,7 +16277,7 @@
                 "standards"
             ],
             "support": {
-                "source": "https://github.com/symfony/event-dispatcher-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/event-dispatcher-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -16278,21 +16297,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:23:12+00:00",
-            "published-time": "2026-06-27T21:46:35+00:00"
+            "time": "2026-09-16T14:15:10+00:00",
+            "published-time": "2026-11-04T11:25:36+00:00"
         },
         {
             "name": "symfony/filesystem",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "5c100e7e176fe077a8fe614751d86104a3c64da8"
+                "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/5c100e7e176fe077a8fe614751d86104a3c64da8",
-                "reference": "5c100e7e176fe077a8fe614751d86104a3c64da8",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/f9a55e92503cecd7d269ad172f504843ea3e754c",
+                "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c",
                 "shasum": ""
             },
             "require": {
@@ -16329,7 +16348,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v7.4.26"
+                "source": "https://github.com/symfony/filesystem/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -16349,21 +16368,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-29T13:37:48+00:00",
-            "published-time": "2026-12-10T12:10:12+00:00"
+            "time": "2026-12-15T12:29:56+00:00",
+            "published-time": "2026-12-16T08:29:27+00:00"
         },
         {
             "name": "symfony/finder",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "5aa544ee6c13535dd24a681dcf2b6f2da67195a7"
+                "reference": "96a6702a7a52b7c6d90788eb601f3741bbc494f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/5aa544ee6c13535dd24a681dcf2b6f2da67195a7",
-                "reference": "5aa544ee6c13535dd24a681dcf2b6f2da67195a7",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/96a6702a7a52b7c6d90788eb601f3741bbc494f3",
+                "reference": "96a6702a7a52b7c6d90788eb601f3741bbc494f3",
                 "shasum": ""
             },
             "require": {
@@ -16398,7 +16417,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v7.4.26"
+                "source": "https://github.com/symfony/finder/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -16418,21 +16437,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-09T21:54:51+00:00",
-            "published-time": "2026-12-10T12:09:23+00:00"
+            "time": "2026-12-11T14:29:01+00:00",
+            "published-time": "2026-12-16T08:29:25+00:00"
         },
         {
             "name": "symfony/http-foundation",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-foundation.git",
-                "reference": "dc2cb5091f5320c224aa08f84fe09c43bc350c6a"
+                "reference": "fd087d43a4f723090e3675bb20bed43bd0e9c702"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-foundation/zipball/dc2cb5091f5320c224aa08f84fe09c43bc350c6a",
-                "reference": "dc2cb5091f5320c224aa08f84fe09c43bc350c6a",
+                "url": "https://api.github.com/repos/symfony/http-foundation/zipball/fd087d43a4f723090e3675bb20bed43bd0e9c702",
+                "reference": "fd087d43a4f723090e3675bb20bed43bd0e9c702",
                 "shasum": ""
             },
             "require": {
@@ -16482,7 +16501,7 @@
             "description": "Defines an object-oriented layer for the HTTP specification",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/http-foundation/tree/v7.4.26"
+                "source": "https://github.com/symfony/http-foundation/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -16502,21 +16521,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-09T21:52:28+00:00",
-            "published-time": "2026-12-10T12:09:08+00:00"
+            "time": "2026-12-16T07:05:10+00:00",
+            "published-time": "2026-12-16T08:29:37+00:00"
         },
         {
             "name": "symfony/http-kernel",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-kernel.git",
-                "reference": "134c55a3fca224e5d9478c65c51a37f03d6edab8"
+                "reference": "1e54aa00c01d804e6ce25be087a71313c75c76f0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-kernel/zipball/134c55a3fca224e5d9478c65c51a37f03d6edab8",
-                "reference": "134c55a3fca224e5d9478c65c51a37f03d6edab8",
+                "url": "https://api.github.com/repos/symfony/http-kernel/zipball/1e54aa00c01d804e6ce25be087a71313c75c76f0",
+                "reference": "1e54aa00c01d804e6ce25be087a71313c75c76f0",
                 "shasum": ""
             },
             "require": {
@@ -16525,7 +16544,7 @@
                 "symfony/deprecation-contracts": "^2.5|^3",
                 "symfony/error-handler": "^6.4|^7.0|^8.0",
                 "symfony/event-dispatcher": "^7.3|^8.0",
-                "symfony/http-foundation": "^7.4.24|^8.1.12",
+                "symfony/http-foundation": "^7.4.27|~8.1.15|^8.2.2",
                 "symfony/polyfill-ctype": "^1.8"
             },
             "conflict": {
@@ -16541,6 +16560,7 @@
                 "symfony/http-client-contracts": "<2.5",
                 "symfony/mailer": "<6.4",
                 "symfony/messenger": "<6.4",
+                "symfony/serializer": "<6.4.53|>=7,<7.4.27|>=8,<8.1.15|>=8.2,<8.2.2",
                 "symfony/translation": "<6.4",
                 "symfony/translation-contracts": "<2.5",
                 "symfony/twig-bridge": "<6.4",
@@ -16602,7 +16622,7 @@
             "description": "Provides a structured process for converting a Request into a Response",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/http-kernel/tree/v7.4.26"
+                "source": "https://github.com/symfony/http-kernel/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -16622,21 +16642,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T12:07:10+00:00",
-            "published-time": "2026-12-10T12:10:27+00:00"
+            "time": "2026-12-16T08:28:15+00:00",
+            "published-time": "2026-12-16T08:30:42+00:00"
         },
         {
             "name": "symfony/mailer",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mailer.git",
-                "reference": "dc460c773aee4ab0160d8cf538b48d70f6931061"
+                "reference": "e3d9a05f226a1359a1b711f5dd886572b058e5e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mailer/zipball/dc460c773aee4ab0160d8cf538b48d70f6931061",
-                "reference": "dc460c773aee4ab0160d8cf538b48d70f6931061",
+                "url": "https://api.github.com/repos/symfony/mailer/zipball/e3d9a05f226a1359a1b711f5dd886572b058e5e5",
+                "reference": "e3d9a05f226a1359a1b711f5dd886572b058e5e5",
                 "shasum": ""
             },
             "require": {
@@ -16658,6 +16678,7 @@
             "require-dev": {
                 "symfony/console": "^6.4|^7.0|^8.0",
                 "symfony/http-client": "^6.4|^7.0|^8.0",
+                "symfony/http-kernel": "^6.4|^7.0|^8.0",
                 "symfony/messenger": "^6.4|^7.0|^8.0",
                 "symfony/twig-bridge": "^6.4|^7.0|^8.0"
             },
@@ -16687,7 +16708,7 @@
             "description": "Helps sending emails",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/mailer/tree/v7.4.26"
+                "source": "https://github.com/symfony/mailer/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -16707,21 +16728,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T08:52:42+00:00",
-            "published-time": "2026-12-10T12:10:35+00:00"
+            "time": "2026-12-15T18:49:26+00:00",
+            "published-time": "2026-12-16T08:30:38+00:00"
         },
         {
             "name": "symfony/mime",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mime.git",
-                "reference": "cc64e91dd05703483057b8d7e7d95c209d538065"
+                "reference": "002f430e3b99a6295979f32ea5b9c735d77ebcb9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mime/zipball/cc64e91dd05703483057b8d7e7d95c209d538065",
-                "reference": "cc64e91dd05703483057b8d7e7d95c209d538065",
+                "url": "https://api.github.com/repos/symfony/mime/zipball/002f430e3b99a6295979f32ea5b9c735d77ebcb9",
+                "reference": "002f430e3b99a6295979f32ea5b9c735d77ebcb9",
                 "shasum": ""
             },
             "require": {
@@ -16777,7 +16798,7 @@
                 "mime-type"
             ],
             "support": {
-                "source": "https://github.com/symfony/mime/tree/v7.4.26"
+                "source": "https://github.com/symfony/mime/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -16797,8 +16818,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T08:56:23+00:00",
-            "published-time": "2026-12-10T12:09:31+00:00"
+            "time": "2026-12-16T07:05:10+00:00",
+            "published-time": "2026-12-16T08:30:26+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -17804,16 +17825,16 @@
         },
         {
             "name": "symfony/process",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "1896d3ad5212d058d68fde0b9b135ada6d327d33"
+                "reference": "78d3d82468c38702c3ab14afdb5429cf24a5f7c4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/1896d3ad5212d058d68fde0b9b135ada6d327d33",
-                "reference": "1896d3ad5212d058d68fde0b9b135ada6d327d33",
+                "url": "https://api.github.com/repos/symfony/process/zipball/78d3d82468c38702c3ab14afdb5429cf24a5f7c4",
+                "reference": "78d3d82468c38702c3ab14afdb5429cf24a5f7c4",
                 "shasum": ""
             },
             "require": {
@@ -17845,7 +17866,7 @@
             "description": "Executes commands in sub-processes",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/process/tree/v7.4.26"
+                "source": "https://github.com/symfony/process/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -17865,21 +17886,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-08T08:52:26+00:00",
-            "published-time": "2026-12-10T12:09:45+00:00"
+            "time": "2026-12-15T16:27:27+00:00",
+            "published-time": "2026-12-16T08:29:38+00:00"
         },
         {
             "name": "symfony/psr-http-message-bridge",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/psr-http-message-bridge.git",
-                "reference": "b0e18ecdcb42943975e28b16b2551c4342652f6d"
+                "reference": "2f7e2b5c602d3341e031a79738e17aabba2fc5b2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/psr-http-message-bridge/zipball/b0e18ecdcb42943975e28b16b2551c4342652f6d",
-                "reference": "b0e18ecdcb42943975e28b16b2551c4342652f6d",
+                "url": "https://api.github.com/repos/symfony/psr-http-message-bridge/zipball/2f7e2b5c602d3341e031a79738e17aabba2fc5b2",
+                "reference": "2f7e2b5c602d3341e031a79738e17aabba2fc5b2",
                 "shasum": ""
             },
             "require": {
@@ -17934,7 +17955,7 @@
                 "psr-7"
             ],
             "support": {
-                "source": "https://github.com/symfony/psr-http-message-bridge/tree/v7.4.26"
+                "source": "https://github.com/symfony/psr-http-message-bridge/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -17954,21 +17975,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-28T15:55:11+00:00",
-            "published-time": "2026-12-10T12:09:21+00:00"
+            "time": "2026-12-15T18:49:24+00:00",
+            "published-time": "2026-12-16T08:30:07+00:00"
         },
         {
             "name": "symfony/routing",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/routing.git",
-                "reference": "8bbc260df590f31407641b35849bf182e571bf16"
+                "reference": "5ee3c5828c1ed99e1b2e44b8baff96072d7ac1d1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/routing/zipball/8bbc260df590f31407641b35849bf182e571bf16",
-                "reference": "8bbc260df590f31407641b35849bf182e571bf16",
+                "url": "https://api.github.com/repos/symfony/routing/zipball/5ee3c5828c1ed99e1b2e44b8baff96072d7ac1d1",
+                "reference": "5ee3c5828c1ed99e1b2e44b8baff96072d7ac1d1",
                 "shasum": ""
             },
             "require": {
@@ -18020,7 +18041,7 @@
                 "url"
             ],
             "support": {
-                "source": "https://github.com/symfony/routing/tree/v7.4.26"
+                "source": "https://github.com/symfony/routing/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -18040,8 +18061,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-08T11:52:37+00:00",
-            "published-time": "2026-12-10T12:10:02+00:00"
+            "time": "2026-12-16T07:05:10+00:00",
+            "published-time": "2026-12-16T08:30:12+00:00"
         },
         {
             "name": "symfony/runtime",
@@ -18131,16 +18152,16 @@
         },
         {
             "name": "symfony/serializer",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/serializer.git",
-                "reference": "53c6b8c78dd8a229a5b4684e9d52660851e6ed65"
+                "reference": "3218a8720e83838f9b0343581b775145463ee5de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/serializer/zipball/53c6b8c78dd8a229a5b4684e9d52660851e6ed65",
-                "reference": "53c6b8c78dd8a229a5b4684e9d52660851e6ed65",
+                "url": "https://api.github.com/repos/symfony/serializer/zipball/3218a8720e83838f9b0343581b775145463ee5de",
+                "reference": "3218a8720e83838f9b0343581b775145463ee5de",
                 "shasum": ""
             },
             "require": {
@@ -18211,7 +18232,7 @@
             "description": "Handles serializing and deserializing data structures, including object graphs, into array structures or other formats like XML and JSON.",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/serializer/tree/v7.4.26"
+                "source": "https://github.com/symfony/serializer/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -18231,21 +18252,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T09:37:29+00:00",
-            "published-time": "2026-12-10T12:08:46+00:00"
+            "time": "2026-12-15T20:32:45+00:00",
+            "published-time": "2026-12-16T08:30:53+00:00"
         },
         {
             "name": "symfony/service-contracts",
-            "version": "v3.7.3",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/service-contracts.git",
-                "reference": "15e6a07ec2a2c75ceb1b21dd98105ee8456d2257"
+                "reference": "052852a96fd5e5ebdb617dba22031e41a3300fb5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/service-contracts/zipball/15e6a07ec2a2c75ceb1b21dd98105ee8456d2257",
-                "reference": "15e6a07ec2a2c75ceb1b21dd98105ee8456d2257",
+                "url": "https://api.github.com/repos/symfony/service-contracts/zipball/052852a96fd5e5ebdb617dba22031e41a3300fb5",
+                "reference": "052852a96fd5e5ebdb617dba22031e41a3300fb5",
                 "shasum": ""
             },
             "require": {
@@ -18263,7 +18284,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -18299,7 +18320,7 @@
                 "standards"
             ],
             "support": {
-                "source": "https://github.com/symfony/service-contracts/tree/v3.7.3"
+                "source": "https://github.com/symfony/service-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -18319,21 +18340,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-07-27T15:39:01+00:00",
-            "published-time": "2026-08-30T19:56:37+00:00"
+            "time": "2026-10-20T17:38:25+00:00",
+            "published-time": "2026-11-04T11:25:33+00:00"
         },
         {
             "name": "symfony/string",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "49f85cd69891fc6a9ec93d05370648cf508fed52"
+                "reference": "d39baf11e1cac9723195f1392a80a6ca19faf82e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/49f85cd69891fc6a9ec93d05370648cf508fed52",
-                "reference": "49f85cd69891fc6a9ec93d05370648cf508fed52",
+                "url": "https://api.github.com/repos/symfony/string/zipball/d39baf11e1cac9723195f1392a80a6ca19faf82e",
+                "reference": "d39baf11e1cac9723195f1392a80a6ca19faf82e",
                 "shasum": ""
             },
             "require": {
@@ -18391,7 +18412,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v7.4.26"
+                "source": "https://github.com/symfony/string/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -18411,21 +18432,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-09T10:56:27+00:00",
-            "published-time": "2026-12-10T12:09:21+00:00"
+            "time": "2026-12-15T14:11:19+00:00",
+            "published-time": "2026-12-16T08:30:16+00:00"
         },
         {
             "name": "symfony/translation-contracts",
-            "version": "v3.7.1",
+            "version": "v3.8.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/translation-contracts.git",
-                "reference": "ccb206b98faccc511ebae8e5fad50f2dc0b30621"
+                "reference": "0a3ae917402632fcba2aeddae9c98332f3d7dd05"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/translation-contracts/zipball/ccb206b98faccc511ebae8e5fad50f2dc0b30621",
-                "reference": "ccb206b98faccc511ebae8e5fad50f2dc0b30621",
+                "url": "https://api.github.com/repos/symfony/translation-contracts/zipball/0a3ae917402632fcba2aeddae9c98332f3d7dd05",
+                "reference": "0a3ae917402632fcba2aeddae9c98332f3d7dd05",
                 "shasum": ""
             },
             "require": {
@@ -18438,7 +18459,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.7-dev"
+                    "dev-main": "3.8-dev"
                 }
             },
             "autoload": {
@@ -18474,7 +18495,7 @@
                 "standards"
             ],
             "support": {
-                "source": "https://github.com/symfony/translation-contracts/tree/v3.7.1"
+                "source": "https://github.com/symfony/translation-contracts/tree/v3.8.1"
             },
             "funding": [
                 {
@@ -18494,21 +18515,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-06-05T06:23:12+00:00",
-            "published-time": "2026-06-27T21:46:40+00:00"
+            "time": "2026-10-03T08:17:19+00:00",
+            "published-time": "2026-11-04T11:25:31+00:00"
         },
         {
             "name": "symfony/validator",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/validator.git",
-                "reference": "faf6a67fd3351b1a1b148be15b6789a42c263c72"
+                "reference": "ea5f30c9777136fe1cee49a2e71b8c657cbff97a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/validator/zipball/faf6a67fd3351b1a1b148be15b6789a42c263c72",
-                "reference": "faf6a67fd3351b1a1b148be15b6789a42c263c72",
+                "url": "https://api.github.com/repos/symfony/validator/zipball/ea5f30c9777136fe1cee49a2e71b8c657cbff97a",
+                "reference": "ea5f30c9777136fe1cee49a2e71b8c657cbff97a",
                 "shasum": ""
             },
             "require": {
@@ -18579,7 +18600,7 @@
             "description": "Provides tools to validate values",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/validator/tree/v7.4.26"
+                "source": "https://github.com/symfony/validator/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -18599,8 +18620,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T11:01:18+00:00",
-            "published-time": "2026-12-10T12:09:39+00:00"
+            "time": "2026-12-16T06:45:38+00:00",
+            "published-time": "2026-12-16T08:29:37+00:00"
         },
         {
             "name": "symfony/var-dumper",
@@ -18692,16 +18713,16 @@
         },
         {
             "name": "symfony/var-exporter",
-            "version": "v7.4.22",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-exporter.git",
-                "reference": "6c967db30708068f6eaedb6ed37973bd86de2241"
+                "reference": "67c9ec64f5a4a7afe4fca10c5629b1861ade2407"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-exporter/zipball/6c967db30708068f6eaedb6ed37973bd86de2241",
-                "reference": "6c967db30708068f6eaedb6ed37973bd86de2241",
+                "url": "https://api.github.com/repos/symfony/var-exporter/zipball/67c9ec64f5a4a7afe4fca10c5629b1861ade2407",
+                "reference": "67c9ec64f5a4a7afe4fca10c5629b1861ade2407",
                 "shasum": ""
             },
             "require": {
@@ -18749,7 +18770,7 @@
                 "serialize"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-exporter/tree/v7.4.22"
+                "source": "https://github.com/symfony/var-exporter/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -18769,21 +18790,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-22T14:50:44+00:00",
-            "published-time": "2026-10-28T18:20:27+00:00"
+            "time": "2026-12-14T11:09:55+00:00",
+            "published-time": "2026-12-16T08:31:00+00:00"
         },
         {
             "name": "symfony/yaml",
-            "version": "v7.4.26",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "aff124a9e6e9d8da659334c89de17bc19a783a7c"
+                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/aff124a9e6e9d8da659334c89de17bc19a783a7c",
-                "reference": "aff124a9e6e9d8da659334c89de17bc19a783a7c",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
+                "reference": "bba25f9fe739f3e6977d7a26f222a8afd7b8af4b",
                 "shasum": ""
             },
             "require": {
@@ -18826,7 +18847,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v7.4.26"
+                "source": "https://github.com/symfony/yaml/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -18846,8 +18867,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T09:57:53+00:00",
-            "published-time": "2026-12-10T12:09:52+00:00"
+            "time": "2026-12-16T07:48:08+00:00",
+            "published-time": "2026-12-16T08:31:21+00:00"
         },
         {
             "name": "tabby/tabby",
