@@ -86,7 +86,6 @@ display:
           buttons: false
           action_title: Action
           clear_on_exposed: true
-          force_selection_info: false
           selected_actions:
             0:
               action_id: bc_dc_node_assign_owner_action
@@ -111,6 +110,7 @@ display:
               action_id: 'entity:unpublish_action:node'
               preconfiguration:
                 add_confirmation: false
+          force_selection_info: false
         title:
           id: title
           table: node_field_data
@@ -1621,7 +1621,6 @@ display:
           buttons: false
           action_title: Action
           clear_on_exposed: true
-          force_selection_info: false
           selected_actions:
             0:
               action_id: bc_dc_node_assign_owner_action
@@ -1646,6 +1645,7 @@ display:
               action_id: 'entity:unpublish_action:node'
               preconfiguration:
                 add_confirmation: false
+          force_selection_info: false
         title:
           id: title
           table: node_field_data
