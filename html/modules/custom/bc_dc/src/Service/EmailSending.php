@@ -11,6 +11,7 @@ use Drupal\Core\Logger\LoggerChannelTrait;
 use Drupal\Core\StringTranslation\StringTranslationTrait;
 use Drupal\Core\StringTranslation\TranslationInterface;
 use Drupal\Core\Url;
+use Drupal\Component\Render\PlainTextOutput;
 use Drupal\node\NodeInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Drupal\cs_notify\Service\NotificationClient;
@@ -167,7 +168,8 @@ class EmailSending implements ContainerInjectionInterface {
           $date_formatter = \Drupal::service('date.formatter');
 
           // GC Notify requires Markdown formatting, not HTML.
-          $body_records_to_review .= t(<<<END_RECORD_TO_REVIEW
+          $body_records_to_review .= PlainTextOutput::renderFromHtml(  // need this line, because t() on its own returns HTML, encoding < as &lt; etc.
+            t(<<<END_RECORD_TO_REVIEW
 [@asset_title](@url_via_login) @review_is_overdue
 * @last_reviewed_heading: @prev_review_date
 * Review Frequency: @review_freq
@@ -175,23 +177,24 @@ class EmailSending implements ContainerInjectionInterface {
 
 
 END_RECORD_TO_REVIEW,
-            [
-              '@asset_title'       => $asset_needing_review->getTitle(),
-              '@url_via_login'     => $url_via_login->toString(),
-              '@review_is_overdue' => $update_type == static::REVIEW_OVERDUE
-                ? '(review of this record is **overdue**)'
-                : '',
-              '@last_reviewed_heading' => $is_first_review ? 'Published' : 'Last Reviewed',
-              '@prev_review_date' => date('F j, Y', $prev_review_date),
-              '@review_freq'      => $review_freq_months == 12
-                ? 'Annually'
-                : $this->formatPlural($review_freq_months, 'Every month', 'Every @count months'),
-              '@next_review_due_heading' => $is_first_review ? 'First Review Due' : 'Next Review Due',
-              '@next_review_ago_or_fromnow' => time() > $next_review_date
-                ? $date_formatter->formatTimeDiffSince($next_review_date) . ' overdue'
-                : $date_formatter->formatTimeDiffUntil($next_review_date) . ' from now',
-              '@next_review_date' => date('F j, Y', $next_review_date),
-            ]
+              [
+                '@asset_title'       => $asset_needing_review->getTitle(),
+                '@url_via_login'     => $url_via_login->toString(),
+                '@review_is_overdue' => $update_type == static::REVIEW_OVERDUE
+                  ? '(review of this record is **overdue**)'
+                  : '',
+                '@last_reviewed_heading' => $is_first_review ? 'Published' : 'Last Reviewed',
+                '@prev_review_date' => date('F j, Y', $prev_review_date),
+                '@review_freq'      => $review_freq_months == 12
+                  ? 'Annually'
+                  : $this->formatPlural($review_freq_months, 'Every month', 'Every @count months'),
+                '@next_review_due_heading' => $is_first_review ? 'First Review Due' : 'Next Review Due',
+                '@next_review_ago_or_fromnow' => time() > $next_review_date
+                  ? $date_formatter->formatTimeDiffSince($next_review_date) . ' overdue'
+                  : $date_formatter->formatTimeDiffUntil($next_review_date) . ' from now',
+                '@next_review_date' => date('F j, Y', $next_review_date),
+              ]
+            )
           );
         }
       }
