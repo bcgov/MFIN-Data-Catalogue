@@ -8,7 +8,7 @@
 #    11.3-php8.4-fpm-alpine3.23 which will get updates to Drupal, PHP and Alpine, as they are released.
 #
 
-FROM drupal:11.3-php8.4-fpm-alpine3.23
+FROM drupal:11.4-php8.4-fpm-alpine
 
 
 # This Drupal-Alpine base image contains a full copy of Drupal (and its vendor folder).
