@@ -161,6 +161,14 @@ $config['environment_indicator.indicator']['name']     = 'localhost';
 $config['environment_indicator.indicator']['bg_color'] = 'hsl(220, 100%, 67%)';
 $config['environment_indicator.indicator']['fg_color'] = '#222330';
 
+
+/**
+ * Set base URL, so that we won't guess incorrectly generating links
+ * to go in emails when running from cron.
+ */
+$settings['bc_dc__public_base_url'] = 'https://' . getenv('DDEV_SITENAME') . '.ddev.site' ?: 'http://localhost:8080';
+
+
 /**
  * Connected Services 'Notify'
  * 
