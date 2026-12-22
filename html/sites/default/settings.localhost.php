@@ -166,7 +166,7 @@ $config['environment_indicator.indicator']['fg_color'] = '#222330';
  * Set base URL, so that we won't guess incorrectly generating links
  * to go in emails when running from cron.
  */
-$settings['bc_dc__public_base_url'] = 'https://' . getenv('DDEV_SITENAME') . '.ddev.site' ?: 'http://localhost:8080';
+$settings['bc_dc__public_base_url'] = getenv('DDEV_PRIMARY_URL') ?: 'http://localhost:8080';
 
 
 /**
